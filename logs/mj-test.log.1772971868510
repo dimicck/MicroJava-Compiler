@@ -1,0 +1,172 @@
+INFO  21:18:30,949 - Compiling source file: D:\VII semestar\PP\PROJEKAT\test\program.mj
+INFO  21:18:31,016 - #2 program
+INFO  21:18:31,016 - #45 test
+INFO  21:18:31,017 - #45 int
+INFO  21:18:31,017 - #45 x
+INFO  21:18:31,017 - #34 ;
+INFO  21:18:31,019 - #42 {
+INFO  21:18:31,019 - #12 void
+INFO  21:18:31,019 - #45 main
+INFO  21:18:31,020 - #38 (
+INFO  21:18:31,021 - #39 )
+INFO  21:18:31,021 - #45 int
+INFO  21:18:31,022 - #45 a
+INFO  21:18:31,022 - #34 ;
+INFO  21:18:31,022 - #42 {
+INFO  21:18:31,022 - #45 a
+INFO  21:18:31,023 - #31 =
+INFO  21:18:31,023 - #46 1
+INFO  21:18:31,023 - #34 ;
+INFO  21:18:31,026 - #9 print
+INFO  21:18:31,026 - #38 (
+INFO  21:18:31,026 - #19 -
+INFO  21:18:31,026 - #45 a
+INFO  21:18:31,026 - #18 +
+INFO  21:18:31,030 - #45 a
+INFO  21:18:31,031 - #39 )
+INFO  21:18:31,032 - #34 ;
+INFO  21:18:31,032 - #43 }
+INFO  21:18:31,033 - #43 }
+INFO  21:18:31,037 - ProgramDecl(
+ test
+  GlobalDeclListMany(
+    GlobalDeclListEmpty(
+    ) [GlobalDeclListEmpty]
+    GlobalDeclVar(
+      VarDeclaration(
+        TypeIdent(
+         int
+        ) [TypeIdent]
+        VarItemDecl(
+         x
+          ArrayNo(
+          ) [ArrayNo]
+        ) [VarItemDecl]
+        VarItemListEmpty(
+        ) [VarItemListEmpty]
+      ) [VarDeclaration]
+    ) [GlobalDeclVar]
+  ) [GlobalDeclListMany]
+  MethodDeclListMany(
+    MethodDeclListEmpty(
+    ) [MethodDeclListEmpty]
+    MethodDeclaration(
+      MethodTypeVoid(
+      ) [MethodTypeVoid]
+     main
+      FormParsAbsent(
+      ) [FormParsAbsent]
+      LocalVarDeclListMany(
+        LocalVarDeclListEmpty(
+        ) [LocalVarDeclListEmpty]
+        VarDeclaration(
+          TypeIdent(
+           int
+          ) [TypeIdent]
+          VarItemDecl(
+           a
+            ArrayNo(
+            ) [ArrayNo]
+          ) [VarItemDecl]
+          VarItemListEmpty(
+          ) [VarItemListEmpty]
+        ) [VarDeclaration]
+      ) [LocalVarDeclListMany]
+      StatementListMany(
+        StatementListMany(
+          StatementListEmpty(
+          ) [StatementListEmpty]
+          StatementMatched(
+            MatchedDesignator(
+              DesignatorAssign(
+                DesignatorIdent(
+                 a
+                  DesignatorSuffixListEmpty(
+                  ) [DesignatorSuffixListEmpty]
+                ) [DesignatorIdent]
+                ExprNode(
+                  ConditionNode(
+                    CondTermNode(
+                      CondFactNode(
+                        RelExprNode(
+                          AddExprTerm(
+                            TermFactor(
+                              FactorNum(
+                               1
+                              ) [FactorNum]
+                            ) [TermFactor]
+                          ) [AddExprTerm]
+                        ) [RelExprNode]
+                        CondFactNoRelop(
+                        ) [CondFactNoRelop]
+                      ) [CondFactNode]
+                      CondTermTailEmpty(
+                      ) [CondTermTailEmpty]
+                    ) [CondTermNode]
+                    ConditionTailEmpty(
+                    ) [ConditionTailEmpty]
+                  ) [ConditionNode]
+                  ExprNoTernary(
+                  ) [ExprNoTernary]
+                ) [ExprNode]
+              ) [DesignatorAssign]
+            ) [MatchedDesignator]
+          ) [StatementMatched]
+        ) [StatementListMany]
+        StatementMatched(
+          MatchedPrint(
+            ExprNode(
+              ConditionNode(
+                CondTermNode(
+                  CondFactNode(
+                    RelExprNode(
+                      AddExprPlusMinus(
+                        AddExprUnaryMinus(
+                          TermFactor(
+                            FactorDesignator(
+                              DesignatorIdent(
+                               a
+                                DesignatorSuffixListEmpty(
+                                ) [DesignatorSuffixListEmpty]
+                              ) [DesignatorIdent]
+                              FactorCallAbsent(
+                              ) [FactorCallAbsent]
+                            ) [FactorDesignator]
+                          ) [TermFactor]
+                        ) [AddExprUnaryMinus]
+                        AddopPlus(
+                        ) [AddopPlus]
+                        TermFactor(
+                          FactorDesignator(
+                            DesignatorIdent(
+                             a
+                              DesignatorSuffixListEmpty(
+                              ) [DesignatorSuffixListEmpty]
+                            ) [DesignatorIdent]
+                            FactorCallAbsent(
+                            ) [FactorCallAbsent]
+                          ) [FactorDesignator]
+                        ) [TermFactor]
+                      ) [AddExprPlusMinus]
+                    ) [RelExprNode]
+                    CondFactNoRelop(
+                    ) [CondFactNoRelop]
+                  ) [CondFactNode]
+                  CondTermTailEmpty(
+                  ) [CondTermTailEmpty]
+                ) [CondTermNode]
+                ConditionTailEmpty(
+                ) [ConditionTailEmpty]
+              ) [ConditionNode]
+              ExprNoTernary(
+              ) [ExprNoTernary]
+            ) [ExprNode]
+            PrintWidthAbsent(
+            ) [PrintWidthAbsent]
+          ) [MatchedPrint]
+        ) [StatementMatched]
+      ) [StatementListMany]
+    ) [MethodDeclaration]
+  ) [MethodDeclListMany]
+) [ProgramDecl]
+INFO  21:18:31,038 - ==================================================================

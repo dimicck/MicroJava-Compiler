@@ -1,0 +1,306 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+parser code {:
+
+	boolean errorDetected;
+	
+	Logger log = Logger.getLogger(getClass());
+	
+	public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+		done_parsing();
+		report_error(message, info);
+	}
+	
+	public void syntax_error(Symbol cur_token) {
+		report_error("\nSintaksna greska", cur_token);	
+	}
+	
+	public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+		report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+	}
+	
+	public void report_error(String message, Object info) {
+		errorDetected = true;
+		
+		StringBuilder msg = new StringBuilder(message);
+		if (info instanceof Symbol)
+			msg.append(" na liniji ").append(((Symbol)info).left);
+			
+		log.error(msg.toString());
+	}
+
+:}
+
+init with {:
+	errorDetected = false;
+:}
+
+scan with {:
+	Symbol s = this.getScanner().next_token();
+	if (s != null && s.value != null)
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+
+terminal PROGRAM, BREAK, ENUM, ELSE, CONST, IF, NEW, PRINT, READ, RETURN, VOID, CONTINUE, FOR, LENGTH, SWITCH, CASE,
+         PLUS, MINUS, MUL, DIV, MOD, EQUAL, NON_EQUAL, GREATER, GREATER_EQUAL, LESS, LESS_EQUAL, AND, OR, ASSIGN, INC, DEC,
+         SEMICOLON, COLON, COMMA, DOT, LEFT_PAREN, RIGHT_PAREN, LEFT_BRACKET, RIGHT_BRACKET, LEFT_BRACE, RIGHT_BRACE, QUESTION;
+
+terminal String IDENT;
+terminal Integer NUM, BOOL;
+terminal Character CHAR;
+
+
+/* NETERMINALI */
+
+non terminal Program, ProgramIdent,
+    DeclarationList, Declaration, ConstDecl, ConstList, ConstItem, ConstValue, VarDecl, VarItem, VarItemList,
+    ArrayOpt, EnumDecl, EnumItem, EnumItemList, EnumValueOpt, MethodDeclList, MethodDecl, MethodType, MethodIdent,
+    LocalVarDeclList, FormParsOpt, FormPars, FormParList, FormPar, StatementList, Statement, MatchedStatement,
+    UnmatchedStatement, DesignatorStatement, DesignatorStatementOpt, ReturnExprOpt, PrintWidthOpt, ConditionOpt,
+    ConditionTail, CondTermTail, CondFactRelopOpt, ActParsOpt, ActPars, ActParsList, FactorCallOpt,
+    DesignatorSuffixList, DesignatorSuffix, NewArrayOpt, CaseList, CaseClause, Relop, Addop, Mulop
+    ;
+
+non terminal rs.etf.pp1.symboltable.concepts.Struct
+    Type, Expr, Condition, CondTerm, CondFact, RelExpr, AddExpr, Term, Factor;
+
+non terminal rs.etf.pp1.symboltable.concepts.Obj Designator;
+
+precedence left ELSE;
+
+start with Program;
+
+
+/* ....................... GRAMMAR RULES ......................... */
+
+Program ::= (ProgramDecl) PROGRAM ProgramIdent DeclarationList LEFT_BRACE MethodDeclList RIGHT_BRACE;
+
+ProgramIdent ::= (ProgramIdent) IDENT;
+
+
+DeclarationList ::= (DeclarationListMany) DeclarationList Declaration
+    |  (DeclarationListEmpty)
+    ;
+
+Declaration ::= (DeclarationConst) ConstDecl
+    |  (DeclarationVar) VarDecl
+    |  (DeclarationEnum) EnumDecl
+    ;
+
+ConstDecl ::= (ConstDeclaration) CONST Type ConstList SEMICOLON;
+
+ConstList ::= (ConstSingle) ConstItem
+    |  (ConstMultiple) ConstList COMMA ConstItem
+    ;
+
+ConstItem ::= (ConstItemDecl) IDENT ASSIGN ConstValue;
+
+ConstValue ::= (ConstValueNum) NUM
+    |  (ConstValueChar) CHAR
+    |  (ConstValueBool) BOOL
+    ;
+
+VarDecl ::= (VarDeclaration) Type VarItem VarItemList SEMICOLON;
+
+VarItemList ::= (VarItemListMany) VarItemList COMMA VarItem
+    |  (VarItemListEmpty)
+    ;
+
+VarItem ::= (VarItemDecl) IDENT ArrayOpt;
+
+ArrayOpt ::= (ArrayYes) LEFT_BRACKET RIGHT_BRACKET
+    |  (ArrayNo)
+    ;
+
+EnumDecl ::= (EnumDeclaration) ENUM IDENT LEFT_BRACE EnumItem EnumItemList RIGHT_BRACE;
+
+EnumItemList ::= (EnumItemListMany) EnumItemList COMMA EnumItem
+    |  (EnumItemListEmpty)
+    ;
+
+EnumItem ::= (EnumItemDecl) IDENT EnumValueOpt;
+
+EnumValueOpt ::= (EnumValueAssigned) ASSIGN NUM
+    |  (EnumValueEmpty)
+    ;
+
+MethodDeclList ::= (MethodDeclListMany) MethodDeclList MethodDecl
+    |  (MethodDeclListEmpty)
+    ;
+
+MethodIdent ::= (MethodIdent) IDENT;
+
+MethodDecl ::= (MethodDeclaration) MethodType MethodIdent LEFT_PAREN FormParsOpt RIGHT_PAREN
+        LocalVarDeclList
+        LEFT_BRACE StatementList RIGHT_BRACE
+    ;
+
+MethodType ::= (MethodTypeType) Type
+    |  (MethodTypeVoid) VOID
+    ;
+
+LocalVarDeclList ::= (LocalVarDeclListMany) LocalVarDeclList VarDecl
+    |  (LocalVarDeclListEmpty)
+    ;
+
+FormParsOpt ::= (FormParsPresent) FormPars
+    |  (FormParsAbsent)
+    ;
+
+FormPars ::= (FormParsList) FormPar FormParList
+    ;
+
+FormParList ::= (FormParListMany) FormParList COMMA FormPar
+    |  (FormParListEmpty)
+    ;
+
+FormPar ::= (FormParDecl) Type IDENT ArrayOpt
+    ;
+
+Type ::= (TypeIdent) IDENT;
+
+StatementList ::= (StatementListMany) StatementList Statement
+    |  (StatementListEmpty)
+    ;
+
+Statement ::= (StatementMatched) MatchedStatement
+    |  (StatementUnmatched) UnmatchedStatement
+    ;
+
+MatchedStatement ::= (MatchedDesignator) DesignatorStatement SEMICOLON
+    |  (MatchedIfElse) IF LEFT_PAREN Condition RIGHT_PAREN MatchedStatement ELSE MatchedStatement
+    |  (MatchedBreak) BREAK SEMICOLON
+    |  (MatchedContinue) CONTINUE SEMICOLON
+    |  (MatchedReturn) RETURN ReturnExprOpt SEMICOLON
+    |  (MatchedRead) READ LEFT_PAREN Designator RIGHT_PAREN SEMICOLON
+    |  (MatchedPrint) PRINT LEFT_PAREN Expr PrintWidthOpt RIGHT_PAREN SEMICOLON
+    |  (MatchedSwitch) SWITCH LEFT_PAREN Expr RIGHT_PAREN LEFT_BRACE CaseList RIGHT_BRACE
+    |  (MatchedFor) FOR LEFT_PAREN DesignatorStatementOpt SEMICOLON ConditionOpt SEMICOLON DesignatorStatementOpt RIGHT_PAREN Statement
+    |  (MatchedBlock) LEFT_BRACE StatementList RIGHT_BRACE
+    ;
+
+UnmatchedStatement ::= (UnmatchedIf) IF LEFT_PAREN Condition RIGHT_PAREN Statement
+    |  (UnmatchedIfElse) IF LEFT_PAREN Condition RIGHT_PAREN MatchedStatement ELSE UnmatchedStatement
+    ;
+
+ReturnExprOpt ::= (ReturnExprPresent) Expr
+    |  (ReturnExprAbsent)
+    ;
+
+PrintWidthOpt ::= (PrintWidthPresent) COMMA NUM
+    |  (PrintWidthAbsent)
+    ;
+
+DesignatorStatementOpt ::= (DesignatorStatementPresent) DesignatorStatement
+    |  (DesignatorStatementAbsent)
+    ;
+
+ConditionOpt ::= (ConditionPresent) Condition
+    |  (ConditionAbsent)
+    ;
+
+CaseList ::= (CaseListMany) CaseList CaseClause
+    |  (CaseListEmpty)
+    ;
+
+CaseClause ::= (CaseClauseDecl) CASE NUM COLON StatementList;
+
+DesignatorStatement ::= (DesignatorAssign) Designator ASSIGN Expr
+    |  (DesignatorCall) Designator LEFT_PAREN ActParsOpt RIGHT_PAREN
+    |  (DesignatorInc) Designator INC
+    |  (DesignatorDec) Designator DEC
+    ;
+
+ActParsOpt ::= (ActParsPresent) ActPars
+    |  (ActParsAbsent)
+    ;
+
+ActPars ::= (ActParsListNode) Expr ActParsList
+    ;
+
+ActParsList ::= (ActParsListMany) ActParsList COMMA Expr
+    |  (ActParsListEmpty)
+    ;
+
+Expr ::= (ExprCond) Condition
+    |  (ExprTernary) Condition QUESTION Expr COLON Expr
+    ;
+
+Condition ::= (ConditionNode) CondTerm ConditionTail;
+
+ConditionTail ::= (ConditionTailOr) OR CondTerm ConditionTail
+    |  (ConditionTailEmpty)
+    ;
+
+CondTerm ::= (CondTermNode) CondFact CondTermTail;
+
+CondTermTail ::= (CondTermTailAnd) AND CondFact CondTermTail
+    |  (CondTermTailEmpty)
+    ;
+
+CondFact ::= (CondFactNode) RelExpr CondFactRelopOpt;
+
+CondFactRelopOpt ::= (CondFactWithRelop) Relop RelExpr
+    |  (CondFactNoRelop)
+    ;
+
+RelExpr ::= (RelExprNode) AddExpr;
+
+AddExpr ::= (AddExprPlusMinus) AddExpr Addop Term
+    |  (AddExprUnaryMinus) MINUS Term
+    |  (AddExprTerm) Term
+    ;
+
+Term ::= (TermMulDivMod) Term Mulop Factor
+    |  (TermFactor) Factor
+    ;
+
+Factor ::= (FactorDesignator) Designator FactorCallOpt
+    |  (FactorNum) NUM
+    |  (FactorChar) CHAR
+    |  (FactorBool) BOOL
+    |  (FactorNew) NEW Type NewArrayOpt
+    |  (FactorExpr) LEFT_PAREN Expr RIGHT_PAREN
+    ;
+
+FactorCallOpt ::= (FactorCallPresent) LEFT_PAREN ActParsOpt RIGHT_PAREN
+    |  (FactorCallAbsent)
+    ;
+
+NewArrayOpt ::= (NewArrayPresent) LEFT_BRACKET Expr RIGHT_BRACKET
+    |  (NewArrayAbsent)
+    ;
+
+Designator ::= (DesignatorIdent) IDENT DesignatorSuffixList;
+
+DesignatorSuffixList ::= (DesignatorSuffixListMany) DesignatorSuffixList DesignatorSuffix
+    |  (DesignatorSuffixListEmpty)
+    ;
+
+DesignatorSuffix ::= (DesignatorField) DOT IDENT
+    |  (DesignatorLength) DOT LENGTH
+    |  (DesignatorArrayElem) LEFT_BRACKET Expr RIGHT_BRACKET
+    ;
+
+Relop ::= (RelopEq) EQUAL
+    |  (RelopNonEq) NON_EQUAL
+    |  (RelopGreater) GREATER
+    |  (RelopGreaterEq) GREATER_EQUAL
+    |  (RelopLess) LESS
+    |  (RelopLessEq) LESS_EQUAL
+    ;
+
+Addop ::= (AddopPlus) PLUS
+    |  (AddopMinus) MINUS
+    ;
+
+Mulop ::= (MulopMul) MUL
+    |  (MulopDiv) DIV
+    |  (MulopMod) MOD
+    ;

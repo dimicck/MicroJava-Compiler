@@ -1,0 +1,9 @@
+INFO  21:13:38,072 - Compiling source file: D:\VII semestar\PP\PROJEKAT\test\program.mj
+INFO  21:13:38,149 - #2 program
+INFO  21:13:38,149 - #45 Test
+INFO  21:13:38,149 - #42 {
+INFO  21:13:38,150 - #45 a
+INFO  21:13:38,150 - #31 =
+ERROR 21:13:38,151 - 
+Sintaksna greska na liniji 3
+ERROR 21:13:38,151 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 3

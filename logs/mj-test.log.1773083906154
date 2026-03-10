@@ -1,0 +1,1691 @@
+INFO  19:51:54,776 - Compiling source file: D:\VII semestar\PP\PROJEKAT\test\invalidTest.mj
+INFO  19:51:54,836 - #2 program
+INFO  19:51:54,836 - #45 InvalidTests
+INFO  19:51:54,836 - #45 int
+INFO  19:51:54,838 - #45 gInt
+INFO  19:51:54,838 - #34 ;
+INFO  19:51:54,840 - #45 char
+INFO  19:51:54,840 - #45 gChar
+INFO  19:51:54,840 - #34 ;
+INFO  19:51:54,840 - #45 int
+INFO  19:51:54,841 - #45 gArr
+INFO  19:51:54,841 - #40 [
+INFO  19:51:54,841 - #41 ]
+INFO  19:51:54,841 - #34 ;
+INFO  19:51:54,842 - #6 const
+INFO  19:51:54,842 - #45 int
+INFO  19:51:54,842 - #45 CI
+INFO  19:51:54,842 - #31 =
+INFO  19:51:54,843 - #46 10
+INFO  19:51:54,843 - #34 ;
+INFO  19:51:54,843 - #42 {
+INFO  19:51:54,843 - #12 void
+INFO  19:51:54,844 - #45 main
+INFO  19:51:54,858 - #38 (
+INFO  19:51:54,859 - #39 )
+INFO  19:51:54,860 - #42 {
+INFO  19:51:54,860 - #43 }
+INFO  19:51:54,861 - #12 void
+INFO  19:51:54,862 - #45 helper
+INFO  19:51:54,862 - #38 (
+INFO  19:51:54,862 - #45 int
+INFO  19:51:54,862 - #45 p
+INFO  19:51:54,862 - #39 )
+INFO  19:51:54,863 - #42 {
+INFO  19:51:54,863 - #43 }
+INFO  19:51:54,864 - #12 void
+INFO  19:51:54,864 - #45 err_undeclared
+INFO  19:51:54,864 - #38 (
+INFO  19:51:54,865 - #39 )
+INFO  19:51:54,865 - #45 int
+INFO  19:51:54,866 - #45 x
+INFO  19:51:54,866 - #34 ;
+INFO  19:51:54,866 - #42 {
+INFO  19:51:54,866 - #45 x
+INFO  19:51:54,867 - #31 =
+INFO  19:51:54,869 - #45 notDeclared
+INFO  19:51:54,870 - #34 ;
+INFO  19:51:54,874 - #45 noSuchFn
+INFO  19:51:54,875 - #38 (
+INFO  19:51:54,875 - #39 )
+INFO  19:51:54,877 - #34 ;
+INFO  19:51:54,877 - #43 }
+INFO  19:51:54,877 - #12 void
+INFO  19:51:54,877 - #45 err_typeAssign
+INFO  19:51:54,877 - #38 (
+INFO  19:51:54,878 - #39 )
+INFO  19:51:54,878 - #45 int
+INFO  19:51:54,878 - #45 i
+INFO  19:51:54,878 - #34 ;
+INFO  19:51:54,878 - #45 char
+INFO  19:51:54,878 - #45 c
+INFO  19:51:54,878 - #34 ;
+INFO  19:51:54,879 - #42 {
+INFO  19:51:54,879 - #45 i
+INFO  19:51:54,879 - #31 =
+INFO  19:51:54,879 - #45 gChar
+INFO  19:51:54,879 - #34 ;
+INFO  19:51:54,879 - #45 c
+INFO  19:51:54,880 - #31 =
+INFO  19:51:54,880 - #45 gInt
+INFO  19:51:54,880 - #34 ;
+INFO  19:51:54,880 - #43 }
+INFO  19:51:54,880 - #12 void
+INFO  19:51:54,880 - #45 err_argCount
+INFO  19:51:54,880 - #38 (
+INFO  19:51:54,880 - #39 )
+INFO  19:51:54,882 - #42 {
+INFO  19:51:54,882 - #45 helper
+INFO  19:51:54,882 - #38 (
+INFO  19:51:54,883 - #39 )
+INFO  19:51:54,884 - #34 ;
+INFO  19:51:54,885 - #45 helper
+INFO  19:51:54,885 - #38 (
+INFO  19:51:54,885 - #46 1
+INFO  19:51:54,885 - #36 ,
+INFO  19:51:54,887 - #46 2
+INFO  19:51:54,887 - #39 )
+INFO  19:51:54,888 - #34 ;
+INFO  19:51:54,888 - #43 }
+INFO  19:51:54,888 - #12 void
+INFO  19:51:54,888 - #45 err_array
+INFO  19:51:54,888 - #38 (
+INFO  19:51:54,888 - #39 )
+INFO  19:51:54,888 - #45 char
+INFO  19:51:54,888 - #45 c
+INFO  19:51:54,889 - #34 ;
+INFO  19:51:54,889 - #42 {
+INFO  19:51:54,889 - #45 gArr
+INFO  19:51:54,889 - #31 =
+INFO  19:51:54,889 - #8 new
+INFO  19:51:54,889 - #45 int
+INFO  19:51:54,889 - #40 [
+INFO  19:51:54,889 - #46 5
+INFO  19:51:54,889 - #41 ]
+INFO  19:51:54,890 - #34 ;
+INFO  19:51:54,890 - #45 gArr
+INFO  19:51:54,890 - #40 [
+INFO  19:51:54,891 - #45 c
+INFO  19:51:54,891 - #41 ]
+INFO  19:51:54,891 - #31 =
+INFO  19:51:54,891 - #46 1
+INFO  19:51:54,891 - #34 ;
+INFO  19:51:54,892 - #45 gInt
+INFO  19:51:54,892 - #31 =
+INFO  19:51:54,892 - #45 gChar
+INFO  19:51:54,892 - #37 .
+INFO  19:51:54,892 - #15 length
+INFO  19:51:54,892 - #34 ;
+INFO  19:51:54,893 - #43 }
+INFO  19:51:54,893 - #45 int
+INFO  19:51:54,893 - #45 err_wrongReturn
+INFO  19:51:54,894 - #38 (
+INFO  19:51:54,894 - #39 )
+INFO  19:51:54,894 - #45 char
+INFO  19:51:54,894 - #45 c
+INFO  19:51:54,894 - #34 ;
+INFO  19:51:54,894 - #42 {
+INFO  19:51:54,894 - #45 c
+INFO  19:51:54,894 - #31 =
+INFO  19:51:54,894 - #48 x
+INFO  19:51:54,895 - #34 ;
+INFO  19:51:54,895 - #11 return
+INFO  19:51:54,895 - #45 c
+INFO  19:51:54,895 - #34 ;
+INFO  19:51:54,895 - #43 }
+INFO  19:51:54,896 - #45 int
+INFO  19:51:54,896 - #45 err_missingReturn
+INFO  19:51:54,896 - #38 (
+INFO  19:51:54,896 - #39 )
+INFO  19:51:54,896 - #42 {
+INFO  19:51:54,896 - #45 gInt
+INFO  19:51:54,896 - #31 =
+INFO  19:51:54,896 - #46 1
+INFO  19:51:54,897 - #34 ;
+INFO  19:51:54,897 - #43 }
+INFO  19:51:54,897 - #12 void
+INFO  19:51:54,897 - #45 err_voidReturnsValue
+INFO  19:51:54,897 - #38 (
+INFO  19:51:54,897 - #39 )
+INFO  19:51:54,897 - #42 {
+INFO  19:51:54,897 - #11 return
+INFO  19:51:54,897 - #45 gInt
+INFO  19:51:54,897 - #34 ;
+INFO  19:51:54,897 - #43 }
+INFO  19:51:54,898 - #12 void
+INFO  19:51:54,898 - #45 err_constLValue
+INFO  19:51:54,898 - #38 (
+INFO  19:51:54,898 - #39 )
+INFO  19:51:54,898 - #42 {
+INFO  19:51:54,898 - #45 CI
+INFO  19:51:54,898 - #31 =
+INFO  19:51:54,899 - #46 5
+INFO  19:51:54,899 - #34 ;
+INFO  19:51:54,899 - #45 CI
+INFO  19:51:54,899 - #32 ++
+INFO  19:51:54,899 - #34 ;
+INFO  19:51:54,899 - #45 CI
+INFO  19:51:54,900 - #33 --
+INFO  19:51:54,900 - #34 ;
+INFO  19:51:54,900 - #43 }
+INFO  19:51:54,900 - #12 void
+INFO  19:51:54,900 - #45 err_arithmetic
+INFO  19:51:54,901 - #38 (
+INFO  19:51:54,901 - #39 )
+INFO  19:51:54,901 - #45 int
+INFO  19:51:54,901 - #45 i
+INFO  19:51:54,901 - #34 ;
+INFO  19:51:54,901 - #45 char
+INFO  19:51:54,901 - #45 c
+INFO  19:51:54,901 - #34 ;
+INFO  19:51:54,902 - #42 {
+INFO  19:51:54,902 - #45 c
+INFO  19:51:54,902 - #31 =
+INFO  19:51:54,902 - #48 x
+INFO  19:51:54,902 - #34 ;
+INFO  19:51:54,902 - #45 i
+INFO  19:51:54,902 - #31 =
+INFO  19:51:54,902 - #45 c
+INFO  19:51:54,902 - #18 +
+INFO  19:51:54,902 - #46 1
+INFO  19:51:54,904 - #34 ;
+INFO  19:51:54,905 - #45 i
+INFO  19:51:54,905 - #31 =
+INFO  19:51:54,905 - #45 c
+INFO  19:51:54,905 - #20 *
+INFO  19:51:54,906 - #46 2
+INFO  19:51:54,907 - #34 ;
+INFO  19:51:54,907 - #45 i
+INFO  19:51:54,907 - #31 =
+INFO  19:51:54,908 - #19 -
+INFO  19:51:54,908 - #45 c
+INFO  19:51:54,908 - #34 ;
+INFO  19:51:54,908 - #43 }
+INFO  19:51:54,908 - #12 void
+INFO  19:51:54,908 - #45 err_readPrint
+INFO  19:51:54,908 - #38 (
+INFO  19:51:54,908 - #39 )
+INFO  19:51:54,909 - #42 {
+INFO  19:51:54,909 - #10 read
+INFO  19:51:54,909 - #38 (
+INFO  19:51:54,909 - #45 CI
+INFO  19:51:54,909 - #39 )
+INFO  19:51:54,909 - #34 ;
+INFO  19:51:54,909 - #9 print
+INFO  19:51:54,909 - #38 (
+INFO  19:51:54,910 - #45 gArr
+INFO  19:51:54,910 - #39 )
+INFO  19:51:54,911 - #34 ;
+INFO  19:51:54,911 - #43 }
+INFO  19:51:54,911 - #12 void
+INFO  19:51:54,912 - #45 err_voidInExpr
+INFO  19:51:54,912 - #38 (
+INFO  19:51:54,912 - #39 )
+INFO  19:51:54,912 - #45 int
+INFO  19:51:54,912 - #45 r
+INFO  19:51:54,912 - #34 ;
+INFO  19:51:54,912 - #42 {
+INFO  19:51:54,912 - #45 r
+INFO  19:51:54,912 - #31 =
+INFO  19:51:54,912 - #45 helper
+INFO  19:51:54,913 - #38 (
+INFO  19:51:54,913 - #46 1
+INFO  19:51:54,913 - #39 )
+INFO  19:51:54,913 - #34 ;
+INFO  19:51:54,913 - #43 }
+INFO  19:51:54,913 - #12 void
+INFO  19:51:54,914 - #45 err_duplicates
+INFO  19:51:54,914 - #38 (
+INFO  19:51:54,914 - #39 )
+INFO  19:51:54,914 - #45 int
+INFO  19:51:54,914 - #45 dup
+INFO  19:51:54,914 - #34 ;
+INFO  19:51:54,914 - #45 int
+INFO  19:51:54,914 - #45 dup
+INFO  19:51:54,915 - #34 ;
+INFO  19:51:54,915 - #42 {
+INFO  19:51:54,915 - #45 gInt
+INFO  19:51:54,916 - #31 =
+INFO  19:51:54,917 - #46 1
+INFO  19:51:54,917 - #34 ;
+INFO  19:51:54,917 - #43 }
+INFO  19:51:54,917 - #43 }
+INFO  19:51:54,927 - ProgramDecl(
+  ProgramIdent(
+   InvalidTests
+  ) [ProgramIdent]
+  DeclarationListMany(
+    DeclarationListMany(
+      DeclarationListMany(
+        DeclarationListMany(
+          DeclarationListEmpty(
+          ) [DeclarationListEmpty]
+          DeclarationVar(
+            VarDeclaration(
+              TypeIdent(
+               int
+              ) [TypeIdent]
+              VarItemDecl(
+               gInt
+                ArrayNo(
+                ) [ArrayNo]
+              ) [VarItemDecl]
+              VarItemListEmpty(
+              ) [VarItemListEmpty]
+            ) [VarDeclaration]
+          ) [DeclarationVar]
+        ) [DeclarationListMany]
+        DeclarationVar(
+          VarDeclaration(
+            TypeIdent(
+             char
+            ) [TypeIdent]
+            VarItemDecl(
+             gChar
+              ArrayNo(
+              ) [ArrayNo]
+            ) [VarItemDecl]
+            VarItemListEmpty(
+            ) [VarItemListEmpty]
+          ) [VarDeclaration]
+        ) [DeclarationVar]
+      ) [DeclarationListMany]
+      DeclarationVar(
+        VarDeclaration(
+          TypeIdent(
+           int
+          ) [TypeIdent]
+          VarItemDecl(
+           gArr
+            ArrayYes(
+            ) [ArrayYes]
+          ) [VarItemDecl]
+          VarItemListEmpty(
+          ) [VarItemListEmpty]
+        ) [VarDeclaration]
+      ) [DeclarationVar]
+    ) [DeclarationListMany]
+    DeclarationConst(
+      ConstDeclaration(
+        TypeIdent(
+         int
+        ) [TypeIdent]
+        ConstSingle(
+          ConstItemDecl(
+           CI
+            ConstValueNum(
+             10
+            ) [ConstValueNum]
+          ) [ConstItemDecl]
+        ) [ConstSingle]
+      ) [ConstDeclaration]
+    ) [DeclarationConst]
+  ) [DeclarationListMany]
+  MethodDeclListMany(
+    MethodDeclListMany(
+      MethodDeclListMany(
+        MethodDeclListMany(
+          MethodDeclListMany(
+            MethodDeclListMany(
+              MethodDeclListMany(
+                MethodDeclListMany(
+                  MethodDeclListMany(
+                    MethodDeclListMany(
+                      MethodDeclListMany(
+                        MethodDeclListMany(
+                          MethodDeclListMany(
+                            MethodDeclListMany(
+                              MethodDeclListEmpty(
+                              ) [MethodDeclListEmpty]
+                              MethodDeclaration(
+                                MethodTypeVoid(
+                                ) [MethodTypeVoid]
+                               main
+                                FormParsAbsent(
+                                ) [FormParsAbsent]
+                                LocalVarDeclListEmpty(
+                                ) [LocalVarDeclListEmpty]
+                                StatementListEmpty(
+                                ) [StatementListEmpty]
+                              ) [MethodDeclaration]
+                            ) [MethodDeclListMany]
+                            MethodDeclaration(
+                              MethodTypeVoid(
+                              ) [MethodTypeVoid]
+                             helper
+                              FormParsPresent(
+                                FormParsList(
+                                  FormParDecl(
+                                    TypeIdent(
+                                     int
+                                    ) [TypeIdent]
+                                   p
+                                    ArrayNo(
+                                    ) [ArrayNo]
+                                  ) [FormParDecl]
+                                  FormParListEmpty(
+                                  ) [FormParListEmpty]
+                                ) [FormParsList]
+                              ) [FormParsPresent]
+                              LocalVarDeclListEmpty(
+                              ) [LocalVarDeclListEmpty]
+                              StatementListEmpty(
+                              ) [StatementListEmpty]
+                            ) [MethodDeclaration]
+                          ) [MethodDeclListMany]
+                          MethodDeclaration(
+                            MethodTypeVoid(
+                            ) [MethodTypeVoid]
+                           err_undeclared
+                            FormParsAbsent(
+                            ) [FormParsAbsent]
+                            LocalVarDeclListMany(
+                              LocalVarDeclListEmpty(
+                              ) [LocalVarDeclListEmpty]
+                              VarDeclaration(
+                                TypeIdent(
+                                 int
+                                ) [TypeIdent]
+                                VarItemDecl(
+                                 x
+                                  ArrayNo(
+                                  ) [ArrayNo]
+                                ) [VarItemDecl]
+                                VarItemListEmpty(
+                                ) [VarItemListEmpty]
+                              ) [VarDeclaration]
+                            ) [LocalVarDeclListMany]
+                            StatementListMany(
+                              StatementListMany(
+                                StatementListEmpty(
+                                ) [StatementListEmpty]
+                                StatementMatched(
+                                  MatchedDesignator(
+                                    DesignatorAssign(
+                                      DesignatorIdent(
+                                       x
+                                        DesignatorSuffixListEmpty(
+                                        ) [DesignatorSuffixListEmpty]
+                                      ) [DesignatorIdent]
+                                      ExprCond(
+                                        ConditionNode(
+                                          CondTermNode(
+                                            CondFactNode(
+                                              RelExprNode(
+                                                AddExprTerm(
+                                                  TermFactor(
+                                                    FactorDesignator(
+                                                      DesignatorIdent(
+                                                       notDeclared
+                                                        DesignatorSuffixListEmpty(
+                                                        ) [DesignatorSuffixListEmpty]
+                                                      ) [DesignatorIdent]
+                                                      FactorCallAbsent(
+                                                      ) [FactorCallAbsent]
+                                                    ) [FactorDesignator]
+                                                  ) [TermFactor]
+                                                ) [AddExprTerm]
+                                              ) [RelExprNode]
+                                              CondFactNoRelop(
+                                              ) [CondFactNoRelop]
+                                            ) [CondFactNode]
+                                            CondTermTailEmpty(
+                                            ) [CondTermTailEmpty]
+                                          ) [CondTermNode]
+                                          ConditionTailEmpty(
+                                          ) [ConditionTailEmpty]
+                                        ) [ConditionNode]
+                                      ) [ExprCond]
+                                    ) [DesignatorAssign]
+                                  ) [MatchedDesignator]
+                                ) [StatementMatched]
+                              ) [StatementListMany]
+                              StatementMatched(
+                                MatchedDesignator(
+                                  DesignatorCall(
+                                    DesignatorIdent(
+                                     noSuchFn
+                                      DesignatorSuffixListEmpty(
+                                      ) [DesignatorSuffixListEmpty]
+                                    ) [DesignatorIdent]
+                                    ActParsAbsent(
+                                    ) [ActParsAbsent]
+                                  ) [DesignatorCall]
+                                ) [MatchedDesignator]
+                              ) [StatementMatched]
+                            ) [StatementListMany]
+                          ) [MethodDeclaration]
+                        ) [MethodDeclListMany]
+                        MethodDeclaration(
+                          MethodTypeVoid(
+                          ) [MethodTypeVoid]
+                         err_typeAssign
+                          FormParsAbsent(
+                          ) [FormParsAbsent]
+                          LocalVarDeclListMany(
+                            LocalVarDeclListMany(
+                              LocalVarDeclListEmpty(
+                              ) [LocalVarDeclListEmpty]
+                              VarDeclaration(
+                                TypeIdent(
+                                 int
+                                ) [TypeIdent]
+                                VarItemDecl(
+                                 i
+                                  ArrayNo(
+                                  ) [ArrayNo]
+                                ) [VarItemDecl]
+                                VarItemListEmpty(
+                                ) [VarItemListEmpty]
+                              ) [VarDeclaration]
+                            ) [LocalVarDeclListMany]
+                            VarDeclaration(
+                              TypeIdent(
+                               char
+                              ) [TypeIdent]
+                              VarItemDecl(
+                               c
+                                ArrayNo(
+                                ) [ArrayNo]
+                              ) [VarItemDecl]
+                              VarItemListEmpty(
+                              ) [VarItemListEmpty]
+                            ) [VarDeclaration]
+                          ) [LocalVarDeclListMany]
+                          StatementListMany(
+                            StatementListMany(
+                              StatementListEmpty(
+                              ) [StatementListEmpty]
+                              StatementMatched(
+                                MatchedDesignator(
+                                  DesignatorAssign(
+                                    DesignatorIdent(
+                                     i
+                                      DesignatorSuffixListEmpty(
+                                      ) [DesignatorSuffixListEmpty]
+                                    ) [DesignatorIdent]
+                                    ExprCond(
+                                      ConditionNode(
+                                        CondTermNode(
+                                          CondFactNode(
+                                            RelExprNode(
+                                              AddExprTerm(
+                                                TermFactor(
+                                                  FactorDesignator(
+                                                    DesignatorIdent(
+                                                     gChar
+                                                      DesignatorSuffixListEmpty(
+                                                      ) [DesignatorSuffixListEmpty]
+                                                    ) [DesignatorIdent]
+                                                    FactorCallAbsent(
+                                                    ) [FactorCallAbsent]
+                                                  ) [FactorDesignator]
+                                                ) [TermFactor]
+                                              ) [AddExprTerm]
+                                            ) [RelExprNode]
+                                            CondFactNoRelop(
+                                            ) [CondFactNoRelop]
+                                          ) [CondFactNode]
+                                          CondTermTailEmpty(
+                                          ) [CondTermTailEmpty]
+                                        ) [CondTermNode]
+                                        ConditionTailEmpty(
+                                        ) [ConditionTailEmpty]
+                                      ) [ConditionNode]
+                                    ) [ExprCond]
+                                  ) [DesignatorAssign]
+                                ) [MatchedDesignator]
+                              ) [StatementMatched]
+                            ) [StatementListMany]
+                            StatementMatched(
+                              MatchedDesignator(
+                                DesignatorAssign(
+                                  DesignatorIdent(
+                                   c
+                                    DesignatorSuffixListEmpty(
+                                    ) [DesignatorSuffixListEmpty]
+                                  ) [DesignatorIdent]
+                                  ExprCond(
+                                    ConditionNode(
+                                      CondTermNode(
+                                        CondFactNode(
+                                          RelExprNode(
+                                            AddExprTerm(
+                                              TermFactor(
+                                                FactorDesignator(
+                                                  DesignatorIdent(
+                                                   gInt
+                                                    DesignatorSuffixListEmpty(
+                                                    ) [DesignatorSuffixListEmpty]
+                                                  ) [DesignatorIdent]
+                                                  FactorCallAbsent(
+                                                  ) [FactorCallAbsent]
+                                                ) [FactorDesignator]
+                                              ) [TermFactor]
+                                            ) [AddExprTerm]
+                                          ) [RelExprNode]
+                                          CondFactNoRelop(
+                                          ) [CondFactNoRelop]
+                                        ) [CondFactNode]
+                                        CondTermTailEmpty(
+                                        ) [CondTermTailEmpty]
+                                      ) [CondTermNode]
+                                      ConditionTailEmpty(
+                                      ) [ConditionTailEmpty]
+                                    ) [ConditionNode]
+                                  ) [ExprCond]
+                                ) [DesignatorAssign]
+                              ) [MatchedDesignator]
+                            ) [StatementMatched]
+                          ) [StatementListMany]
+                        ) [MethodDeclaration]
+                      ) [MethodDeclListMany]
+                      MethodDeclaration(
+                        MethodTypeVoid(
+                        ) [MethodTypeVoid]
+                       err_argCount
+                        FormParsAbsent(
+                        ) [FormParsAbsent]
+                        LocalVarDeclListEmpty(
+                        ) [LocalVarDeclListEmpty]
+                        StatementListMany(
+                          StatementListMany(
+                            StatementListEmpty(
+                            ) [StatementListEmpty]
+                            StatementMatched(
+                              MatchedDesignator(
+                                DesignatorCall(
+                                  DesignatorIdent(
+                                   helper
+                                    DesignatorSuffixListEmpty(
+                                    ) [DesignatorSuffixListEmpty]
+                                  ) [DesignatorIdent]
+                                  ActParsAbsent(
+                                  ) [ActParsAbsent]
+                                ) [DesignatorCall]
+                              ) [MatchedDesignator]
+                            ) [StatementMatched]
+                          ) [StatementListMany]
+                          StatementMatched(
+                            MatchedDesignator(
+                              DesignatorCall(
+                                DesignatorIdent(
+                                 helper
+                                  DesignatorSuffixListEmpty(
+                                  ) [DesignatorSuffixListEmpty]
+                                ) [DesignatorIdent]
+                                ActParsPresent(
+                                  ActParsListNode(
+                                    ExprCond(
+                                      ConditionNode(
+                                        CondTermNode(
+                                          CondFactNode(
+                                            RelExprNode(
+                                              AddExprTerm(
+                                                TermFactor(
+                                                  FactorNum(
+                                                   1
+                                                  ) [FactorNum]
+                                                ) [TermFactor]
+                                              ) [AddExprTerm]
+                                            ) [RelExprNode]
+                                            CondFactNoRelop(
+                                            ) [CondFactNoRelop]
+                                          ) [CondFactNode]
+                                          CondTermTailEmpty(
+                                          ) [CondTermTailEmpty]
+                                        ) [CondTermNode]
+                                        ConditionTailEmpty(
+                                        ) [ConditionTailEmpty]
+                                      ) [ConditionNode]
+                                    ) [ExprCond]
+                                    ActParsListMany(
+                                      ActParsListEmpty(
+                                      ) [ActParsListEmpty]
+                                      ExprCond(
+                                        ConditionNode(
+                                          CondTermNode(
+                                            CondFactNode(
+                                              RelExprNode(
+                                                AddExprTerm(
+                                                  TermFactor(
+                                                    FactorNum(
+                                                     2
+                                                    ) [FactorNum]
+                                                  ) [TermFactor]
+                                                ) [AddExprTerm]
+                                              ) [RelExprNode]
+                                              CondFactNoRelop(
+                                              ) [CondFactNoRelop]
+                                            ) [CondFactNode]
+                                            CondTermTailEmpty(
+                                            ) [CondTermTailEmpty]
+                                          ) [CondTermNode]
+                                          ConditionTailEmpty(
+                                          ) [ConditionTailEmpty]
+                                        ) [ConditionNode]
+                                      ) [ExprCond]
+                                    ) [ActParsListMany]
+                                  ) [ActParsListNode]
+                                ) [ActParsPresent]
+                              ) [DesignatorCall]
+                            ) [MatchedDesignator]
+                          ) [StatementMatched]
+                        ) [StatementListMany]
+                      ) [MethodDeclaration]
+                    ) [MethodDeclListMany]
+                    MethodDeclaration(
+                      MethodTypeVoid(
+                      ) [MethodTypeVoid]
+                     err_array
+                      FormParsAbsent(
+                      ) [FormParsAbsent]
+                      LocalVarDeclListMany(
+                        LocalVarDeclListEmpty(
+                        ) [LocalVarDeclListEmpty]
+                        VarDeclaration(
+                          TypeIdent(
+                           char
+                          ) [TypeIdent]
+                          VarItemDecl(
+                           c
+                            ArrayNo(
+                            ) [ArrayNo]
+                          ) [VarItemDecl]
+                          VarItemListEmpty(
+                          ) [VarItemListEmpty]
+                        ) [VarDeclaration]
+                      ) [LocalVarDeclListMany]
+                      StatementListMany(
+                        StatementListMany(
+                          StatementListMany(
+                            StatementListEmpty(
+                            ) [StatementListEmpty]
+                            StatementMatched(
+                              MatchedDesignator(
+                                DesignatorAssign(
+                                  DesignatorIdent(
+                                   gArr
+                                    DesignatorSuffixListEmpty(
+                                    ) [DesignatorSuffixListEmpty]
+                                  ) [DesignatorIdent]
+                                  ExprCond(
+                                    ConditionNode(
+                                      CondTermNode(
+                                        CondFactNode(
+                                          RelExprNode(
+                                            AddExprTerm(
+                                              TermFactor(
+                                                FactorNew(
+                                                  TypeIdent(
+                                                   int
+                                                  ) [TypeIdent]
+                                                  NewArrayPresent(
+                                                    ExprCond(
+                                                      ConditionNode(
+                                                        CondTermNode(
+                                                          CondFactNode(
+                                                            RelExprNode(
+                                                              AddExprTerm(
+                                                                TermFactor(
+                                                                  FactorNum(
+                                                                   5
+                                                                  ) [FactorNum]
+                                                                ) [TermFactor]
+                                                              ) [AddExprTerm]
+                                                            ) [RelExprNode]
+                                                            CondFactNoRelop(
+                                                            ) [CondFactNoRelop]
+                                                          ) [CondFactNode]
+                                                          CondTermTailEmpty(
+                                                          ) [CondTermTailEmpty]
+                                                        ) [CondTermNode]
+                                                        ConditionTailEmpty(
+                                                        ) [ConditionTailEmpty]
+                                                      ) [ConditionNode]
+                                                    ) [ExprCond]
+                                                  ) [NewArrayPresent]
+                                                ) [FactorNew]
+                                              ) [TermFactor]
+                                            ) [AddExprTerm]
+                                          ) [RelExprNode]
+                                          CondFactNoRelop(
+                                          ) [CondFactNoRelop]
+                                        ) [CondFactNode]
+                                        CondTermTailEmpty(
+                                        ) [CondTermTailEmpty]
+                                      ) [CondTermNode]
+                                      ConditionTailEmpty(
+                                      ) [ConditionTailEmpty]
+                                    ) [ConditionNode]
+                                  ) [ExprCond]
+                                ) [DesignatorAssign]
+                              ) [MatchedDesignator]
+                            ) [StatementMatched]
+                          ) [StatementListMany]
+                          StatementMatched(
+                            MatchedDesignator(
+                              DesignatorAssign(
+                                DesignatorIdent(
+                                 gArr
+                                  DesignatorSuffixListMany(
+                                    DesignatorSuffixListEmpty(
+                                    ) [DesignatorSuffixListEmpty]
+                                    DesignatorArrayElem(
+                                      ExprCond(
+                                        ConditionNode(
+                                          CondTermNode(
+                                            CondFactNode(
+                                              RelExprNode(
+                                                AddExprTerm(
+                                                  TermFactor(
+                                                    FactorDesignator(
+                                                      DesignatorIdent(
+                                                       c
+                                                        DesignatorSuffixListEmpty(
+                                                        ) [DesignatorSuffixListEmpty]
+                                                      ) [DesignatorIdent]
+                                                      FactorCallAbsent(
+                                                      ) [FactorCallAbsent]
+                                                    ) [FactorDesignator]
+                                                  ) [TermFactor]
+                                                ) [AddExprTerm]
+                                              ) [RelExprNode]
+                                              CondFactNoRelop(
+                                              ) [CondFactNoRelop]
+                                            ) [CondFactNode]
+                                            CondTermTailEmpty(
+                                            ) [CondTermTailEmpty]
+                                          ) [CondTermNode]
+                                          ConditionTailEmpty(
+                                          ) [ConditionTailEmpty]
+                                        ) [ConditionNode]
+                                      ) [ExprCond]
+                                    ) [DesignatorArrayElem]
+                                  ) [DesignatorSuffixListMany]
+                                ) [DesignatorIdent]
+                                ExprCond(
+                                  ConditionNode(
+                                    CondTermNode(
+                                      CondFactNode(
+                                        RelExprNode(
+                                          AddExprTerm(
+                                            TermFactor(
+                                              FactorNum(
+                                               1
+                                              ) [FactorNum]
+                                            ) [TermFactor]
+                                          ) [AddExprTerm]
+                                        ) [RelExprNode]
+                                        CondFactNoRelop(
+                                        ) [CondFactNoRelop]
+                                      ) [CondFactNode]
+                                      CondTermTailEmpty(
+                                      ) [CondTermTailEmpty]
+                                    ) [CondTermNode]
+                                    ConditionTailEmpty(
+                                    ) [ConditionTailEmpty]
+                                  ) [ConditionNode]
+                                ) [ExprCond]
+                              ) [DesignatorAssign]
+                            ) [MatchedDesignator]
+                          ) [StatementMatched]
+                        ) [StatementListMany]
+                        StatementMatched(
+                          MatchedDesignator(
+                            DesignatorAssign(
+                              DesignatorIdent(
+                               gInt
+                                DesignatorSuffixListEmpty(
+                                ) [DesignatorSuffixListEmpty]
+                              ) [DesignatorIdent]
+                              ExprCond(
+                                ConditionNode(
+                                  CondTermNode(
+                                    CondFactNode(
+                                      RelExprNode(
+                                        AddExprTerm(
+                                          TermFactor(
+                                            FactorDesignator(
+                                              DesignatorIdent(
+                                               gChar
+                                                DesignatorSuffixListMany(
+                                                  DesignatorSuffixListEmpty(
+                                                  ) [DesignatorSuffixListEmpty]
+                                                  DesignatorLength(
+                                                  ) [DesignatorLength]
+                                                ) [DesignatorSuffixListMany]
+                                              ) [DesignatorIdent]
+                                              FactorCallAbsent(
+                                              ) [FactorCallAbsent]
+                                            ) [FactorDesignator]
+                                          ) [TermFactor]
+                                        ) [AddExprTerm]
+                                      ) [RelExprNode]
+                                      CondFactNoRelop(
+                                      ) [CondFactNoRelop]
+                                    ) [CondFactNode]
+                                    CondTermTailEmpty(
+                                    ) [CondTermTailEmpty]
+                                  ) [CondTermNode]
+                                  ConditionTailEmpty(
+                                  ) [ConditionTailEmpty]
+                                ) [ConditionNode]
+                              ) [ExprCond]
+                            ) [DesignatorAssign]
+                          ) [MatchedDesignator]
+                        ) [StatementMatched]
+                      ) [StatementListMany]
+                    ) [MethodDeclaration]
+                  ) [MethodDeclListMany]
+                  MethodDeclaration(
+                    MethodTypeType(
+                      TypeIdent(
+                       int
+                      ) [TypeIdent]
+                    ) [MethodTypeType]
+                   err_wrongReturn
+                    FormParsAbsent(
+                    ) [FormParsAbsent]
+                    LocalVarDeclListMany(
+                      LocalVarDeclListEmpty(
+                      ) [LocalVarDeclListEmpty]
+                      VarDeclaration(
+                        TypeIdent(
+                         char
+                        ) [TypeIdent]
+                        VarItemDecl(
+                         c
+                          ArrayNo(
+                          ) [ArrayNo]
+                        ) [VarItemDecl]
+                        VarItemListEmpty(
+                        ) [VarItemListEmpty]
+                      ) [VarDeclaration]
+                    ) [LocalVarDeclListMany]
+                    StatementListMany(
+                      StatementListMany(
+                        StatementListEmpty(
+                        ) [StatementListEmpty]
+                        StatementMatched(
+                          MatchedDesignator(
+                            DesignatorAssign(
+                              DesignatorIdent(
+                               c
+                                DesignatorSuffixListEmpty(
+                                ) [DesignatorSuffixListEmpty]
+                              ) [DesignatorIdent]
+                              ExprCond(
+                                ConditionNode(
+                                  CondTermNode(
+                                    CondFactNode(
+                                      RelExprNode(
+                                        AddExprTerm(
+                                          TermFactor(
+                                            FactorChar(
+                                             x
+                                            ) [FactorChar]
+                                          ) [TermFactor]
+                                        ) [AddExprTerm]
+                                      ) [RelExprNode]
+                                      CondFactNoRelop(
+                                      ) [CondFactNoRelop]
+                                    ) [CondFactNode]
+                                    CondTermTailEmpty(
+                                    ) [CondTermTailEmpty]
+                                  ) [CondTermNode]
+                                  ConditionTailEmpty(
+                                  ) [ConditionTailEmpty]
+                                ) [ConditionNode]
+                              ) [ExprCond]
+                            ) [DesignatorAssign]
+                          ) [MatchedDesignator]
+                        ) [StatementMatched]
+                      ) [StatementListMany]
+                      StatementMatched(
+                        MatchedReturn(
+                          ReturnExprPresent(
+                            ExprCond(
+                              ConditionNode(
+                                CondTermNode(
+                                  CondFactNode(
+                                    RelExprNode(
+                                      AddExprTerm(
+                                        TermFactor(
+                                          FactorDesignator(
+                                            DesignatorIdent(
+                                             c
+                                              DesignatorSuffixListEmpty(
+                                              ) [DesignatorSuffixListEmpty]
+                                            ) [DesignatorIdent]
+                                            FactorCallAbsent(
+                                            ) [FactorCallAbsent]
+                                          ) [FactorDesignator]
+                                        ) [TermFactor]
+                                      ) [AddExprTerm]
+                                    ) [RelExprNode]
+                                    CondFactNoRelop(
+                                    ) [CondFactNoRelop]
+                                  ) [CondFactNode]
+                                  CondTermTailEmpty(
+                                  ) [CondTermTailEmpty]
+                                ) [CondTermNode]
+                                ConditionTailEmpty(
+                                ) [ConditionTailEmpty]
+                              ) [ConditionNode]
+                            ) [ExprCond]
+                          ) [ReturnExprPresent]
+                        ) [MatchedReturn]
+                      ) [StatementMatched]
+                    ) [StatementListMany]
+                  ) [MethodDeclaration]
+                ) [MethodDeclListMany]
+                MethodDeclaration(
+                  MethodTypeType(
+                    TypeIdent(
+                     int
+                    ) [TypeIdent]
+                  ) [MethodTypeType]
+                 err_missingReturn
+                  FormParsAbsent(
+                  ) [FormParsAbsent]
+                  LocalVarDeclListEmpty(
+                  ) [LocalVarDeclListEmpty]
+                  StatementListMany(
+                    StatementListEmpty(
+                    ) [StatementListEmpty]
+                    StatementMatched(
+                      MatchedDesignator(
+                        DesignatorAssign(
+                          DesignatorIdent(
+                           gInt
+                            DesignatorSuffixListEmpty(
+                            ) [DesignatorSuffixListEmpty]
+                          ) [DesignatorIdent]
+                          ExprCond(
+                            ConditionNode(
+                              CondTermNode(
+                                CondFactNode(
+                                  RelExprNode(
+                                    AddExprTerm(
+                                      TermFactor(
+                                        FactorNum(
+                                         1
+                                        ) [FactorNum]
+                                      ) [TermFactor]
+                                    ) [AddExprTerm]
+                                  ) [RelExprNode]
+                                  CondFactNoRelop(
+                                  ) [CondFactNoRelop]
+                                ) [CondFactNode]
+                                CondTermTailEmpty(
+                                ) [CondTermTailEmpty]
+                              ) [CondTermNode]
+                              ConditionTailEmpty(
+                              ) [ConditionTailEmpty]
+                            ) [ConditionNode]
+                          ) [ExprCond]
+                        ) [DesignatorAssign]
+                      ) [MatchedDesignator]
+                    ) [StatementMatched]
+                  ) [StatementListMany]
+                ) [MethodDeclaration]
+              ) [MethodDeclListMany]
+              MethodDeclaration(
+                MethodTypeVoid(
+                ) [MethodTypeVoid]
+               err_voidReturnsValue
+                FormParsAbsent(
+                ) [FormParsAbsent]
+                LocalVarDeclListEmpty(
+                ) [LocalVarDeclListEmpty]
+                StatementListMany(
+                  StatementListEmpty(
+                  ) [StatementListEmpty]
+                  StatementMatched(
+                    MatchedReturn(
+                      ReturnExprPresent(
+                        ExprCond(
+                          ConditionNode(
+                            CondTermNode(
+                              CondFactNode(
+                                RelExprNode(
+                                  AddExprTerm(
+                                    TermFactor(
+                                      FactorDesignator(
+                                        DesignatorIdent(
+                                         gInt
+                                          DesignatorSuffixListEmpty(
+                                          ) [DesignatorSuffixListEmpty]
+                                        ) [DesignatorIdent]
+                                        FactorCallAbsent(
+                                        ) [FactorCallAbsent]
+                                      ) [FactorDesignator]
+                                    ) [TermFactor]
+                                  ) [AddExprTerm]
+                                ) [RelExprNode]
+                                CondFactNoRelop(
+                                ) [CondFactNoRelop]
+                              ) [CondFactNode]
+                              CondTermTailEmpty(
+                              ) [CondTermTailEmpty]
+                            ) [CondTermNode]
+                            ConditionTailEmpty(
+                            ) [ConditionTailEmpty]
+                          ) [ConditionNode]
+                        ) [ExprCond]
+                      ) [ReturnExprPresent]
+                    ) [MatchedReturn]
+                  ) [StatementMatched]
+                ) [StatementListMany]
+              ) [MethodDeclaration]
+            ) [MethodDeclListMany]
+            MethodDeclaration(
+              MethodTypeVoid(
+              ) [MethodTypeVoid]
+             err_constLValue
+              FormParsAbsent(
+              ) [FormParsAbsent]
+              LocalVarDeclListEmpty(
+              ) [LocalVarDeclListEmpty]
+              StatementListMany(
+                StatementListMany(
+                  StatementListMany(
+                    StatementListEmpty(
+                    ) [StatementListEmpty]
+                    StatementMatched(
+                      MatchedDesignator(
+                        DesignatorAssign(
+                          DesignatorIdent(
+                           CI
+                            DesignatorSuffixListEmpty(
+                            ) [DesignatorSuffixListEmpty]
+                          ) [DesignatorIdent]
+                          ExprCond(
+                            ConditionNode(
+                              CondTermNode(
+                                CondFactNode(
+                                  RelExprNode(
+                                    AddExprTerm(
+                                      TermFactor(
+                                        FactorNum(
+                                         5
+                                        ) [FactorNum]
+                                      ) [TermFactor]
+                                    ) [AddExprTerm]
+                                  ) [RelExprNode]
+                                  CondFactNoRelop(
+                                  ) [CondFactNoRelop]
+                                ) [CondFactNode]
+                                CondTermTailEmpty(
+                                ) [CondTermTailEmpty]
+                              ) [CondTermNode]
+                              ConditionTailEmpty(
+                              ) [ConditionTailEmpty]
+                            ) [ConditionNode]
+                          ) [ExprCond]
+                        ) [DesignatorAssign]
+                      ) [MatchedDesignator]
+                    ) [StatementMatched]
+                  ) [StatementListMany]
+                  StatementMatched(
+                    MatchedDesignator(
+                      DesignatorInc(
+                        DesignatorIdent(
+                         CI
+                          DesignatorSuffixListEmpty(
+                          ) [DesignatorSuffixListEmpty]
+                        ) [DesignatorIdent]
+                      ) [DesignatorInc]
+                    ) [MatchedDesignator]
+                  ) [StatementMatched]
+                ) [StatementListMany]
+                StatementMatched(
+                  MatchedDesignator(
+                    DesignatorDec(
+                      DesignatorIdent(
+                       CI
+                        DesignatorSuffixListEmpty(
+                        ) [DesignatorSuffixListEmpty]
+                      ) [DesignatorIdent]
+                    ) [DesignatorDec]
+                  ) [MatchedDesignator]
+                ) [StatementMatched]
+              ) [StatementListMany]
+            ) [MethodDeclaration]
+          ) [MethodDeclListMany]
+          MethodDeclaration(
+            MethodTypeVoid(
+            ) [MethodTypeVoid]
+           err_arithmetic
+            FormParsAbsent(
+            ) [FormParsAbsent]
+            LocalVarDeclListMany(
+              LocalVarDeclListMany(
+                LocalVarDeclListEmpty(
+                ) [LocalVarDeclListEmpty]
+                VarDeclaration(
+                  TypeIdent(
+                   int
+                  ) [TypeIdent]
+                  VarItemDecl(
+                   i
+                    ArrayNo(
+                    ) [ArrayNo]
+                  ) [VarItemDecl]
+                  VarItemListEmpty(
+                  ) [VarItemListEmpty]
+                ) [VarDeclaration]
+              ) [LocalVarDeclListMany]
+              VarDeclaration(
+                TypeIdent(
+                 char
+                ) [TypeIdent]
+                VarItemDecl(
+                 c
+                  ArrayNo(
+                  ) [ArrayNo]
+                ) [VarItemDecl]
+                VarItemListEmpty(
+                ) [VarItemListEmpty]
+              ) [VarDeclaration]
+            ) [LocalVarDeclListMany]
+            StatementListMany(
+              StatementListMany(
+                StatementListMany(
+                  StatementListMany(
+                    StatementListEmpty(
+                    ) [StatementListEmpty]
+                    StatementMatched(
+                      MatchedDesignator(
+                        DesignatorAssign(
+                          DesignatorIdent(
+                           c
+                            DesignatorSuffixListEmpty(
+                            ) [DesignatorSuffixListEmpty]
+                          ) [DesignatorIdent]
+                          ExprCond(
+                            ConditionNode(
+                              CondTermNode(
+                                CondFactNode(
+                                  RelExprNode(
+                                    AddExprTerm(
+                                      TermFactor(
+                                        FactorChar(
+                                         x
+                                        ) [FactorChar]
+                                      ) [TermFactor]
+                                    ) [AddExprTerm]
+                                  ) [RelExprNode]
+                                  CondFactNoRelop(
+                                  ) [CondFactNoRelop]
+                                ) [CondFactNode]
+                                CondTermTailEmpty(
+                                ) [CondTermTailEmpty]
+                              ) [CondTermNode]
+                              ConditionTailEmpty(
+                              ) [ConditionTailEmpty]
+                            ) [ConditionNode]
+                          ) [ExprCond]
+                        ) [DesignatorAssign]
+                      ) [MatchedDesignator]
+                    ) [StatementMatched]
+                  ) [StatementListMany]
+                  StatementMatched(
+                    MatchedDesignator(
+                      DesignatorAssign(
+                        DesignatorIdent(
+                         i
+                          DesignatorSuffixListEmpty(
+                          ) [DesignatorSuffixListEmpty]
+                        ) [DesignatorIdent]
+                        ExprCond(
+                          ConditionNode(
+                            CondTermNode(
+                              CondFactNode(
+                                RelExprNode(
+                                  AddExprPlusMinus(
+                                    AddExprTerm(
+                                      TermFactor(
+                                        FactorDesignator(
+                                          DesignatorIdent(
+                                           c
+                                            DesignatorSuffixListEmpty(
+                                            ) [DesignatorSuffixListEmpty]
+                                          ) [DesignatorIdent]
+                                          FactorCallAbsent(
+                                          ) [FactorCallAbsent]
+                                        ) [FactorDesignator]
+                                      ) [TermFactor]
+                                    ) [AddExprTerm]
+                                    AddopPlus(
+                                    ) [AddopPlus]
+                                    TermFactor(
+                                      FactorNum(
+                                       1
+                                      ) [FactorNum]
+                                    ) [TermFactor]
+                                  ) [AddExprPlusMinus]
+                                ) [RelExprNode]
+                                CondFactNoRelop(
+                                ) [CondFactNoRelop]
+                              ) [CondFactNode]
+                              CondTermTailEmpty(
+                              ) [CondTermTailEmpty]
+                            ) [CondTermNode]
+                            ConditionTailEmpty(
+                            ) [ConditionTailEmpty]
+                          ) [ConditionNode]
+                        ) [ExprCond]
+                      ) [DesignatorAssign]
+                    ) [MatchedDesignator]
+                  ) [StatementMatched]
+                ) [StatementListMany]
+                StatementMatched(
+                  MatchedDesignator(
+                    DesignatorAssign(
+                      DesignatorIdent(
+                       i
+                        DesignatorSuffixListEmpty(
+                        ) [DesignatorSuffixListEmpty]
+                      ) [DesignatorIdent]
+                      ExprCond(
+                        ConditionNode(
+                          CondTermNode(
+                            CondFactNode(
+                              RelExprNode(
+                                AddExprTerm(
+                                  TermMulDivMod(
+                                    TermFactor(
+                                      FactorDesignator(
+                                        DesignatorIdent(
+                                         c
+                                          DesignatorSuffixListEmpty(
+                                          ) [DesignatorSuffixListEmpty]
+                                        ) [DesignatorIdent]
+                                        FactorCallAbsent(
+                                        ) [FactorCallAbsent]
+                                      ) [FactorDesignator]
+                                    ) [TermFactor]
+                                    MulopMul(
+                                    ) [MulopMul]
+                                    FactorNum(
+                                     2
+                                    ) [FactorNum]
+                                  ) [TermMulDivMod]
+                                ) [AddExprTerm]
+                              ) [RelExprNode]
+                              CondFactNoRelop(
+                              ) [CondFactNoRelop]
+                            ) [CondFactNode]
+                            CondTermTailEmpty(
+                            ) [CondTermTailEmpty]
+                          ) [CondTermNode]
+                          ConditionTailEmpty(
+                          ) [ConditionTailEmpty]
+                        ) [ConditionNode]
+                      ) [ExprCond]
+                    ) [DesignatorAssign]
+                  ) [MatchedDesignator]
+                ) [StatementMatched]
+              ) [StatementListMany]
+              StatementMatched(
+                MatchedDesignator(
+                  DesignatorAssign(
+                    DesignatorIdent(
+                     i
+                      DesignatorSuffixListEmpty(
+                      ) [DesignatorSuffixListEmpty]
+                    ) [DesignatorIdent]
+                    ExprCond(
+                      ConditionNode(
+                        CondTermNode(
+                          CondFactNode(
+                            RelExprNode(
+                              AddExprUnaryMinus(
+                                TermFactor(
+                                  FactorDesignator(
+                                    DesignatorIdent(
+                                     c
+                                      DesignatorSuffixListEmpty(
+                                      ) [DesignatorSuffixListEmpty]
+                                    ) [DesignatorIdent]
+                                    FactorCallAbsent(
+                                    ) [FactorCallAbsent]
+                                  ) [FactorDesignator]
+                                ) [TermFactor]
+                              ) [AddExprUnaryMinus]
+                            ) [RelExprNode]
+                            CondFactNoRelop(
+                            ) [CondFactNoRelop]
+                          ) [CondFactNode]
+                          CondTermTailEmpty(
+                          ) [CondTermTailEmpty]
+                        ) [CondTermNode]
+                        ConditionTailEmpty(
+                        ) [ConditionTailEmpty]
+                      ) [ConditionNode]
+                    ) [ExprCond]
+                  ) [DesignatorAssign]
+                ) [MatchedDesignator]
+              ) [StatementMatched]
+            ) [StatementListMany]
+          ) [MethodDeclaration]
+        ) [MethodDeclListMany]
+        MethodDeclaration(
+          MethodTypeVoid(
+          ) [MethodTypeVoid]
+         err_readPrint
+          FormParsAbsent(
+          ) [FormParsAbsent]
+          LocalVarDeclListEmpty(
+          ) [LocalVarDeclListEmpty]
+          StatementListMany(
+            StatementListMany(
+              StatementListEmpty(
+              ) [StatementListEmpty]
+              StatementMatched(
+                MatchedRead(
+                  DesignatorIdent(
+                   CI
+                    DesignatorSuffixListEmpty(
+                    ) [DesignatorSuffixListEmpty]
+                  ) [DesignatorIdent]
+                ) [MatchedRead]
+              ) [StatementMatched]
+            ) [StatementListMany]
+            StatementMatched(
+              MatchedPrint(
+                ExprCond(
+                  ConditionNode(
+                    CondTermNode(
+                      CondFactNode(
+                        RelExprNode(
+                          AddExprTerm(
+                            TermFactor(
+                              FactorDesignator(
+                                DesignatorIdent(
+                                 gArr
+                                  DesignatorSuffixListEmpty(
+                                  ) [DesignatorSuffixListEmpty]
+                                ) [DesignatorIdent]
+                                FactorCallAbsent(
+                                ) [FactorCallAbsent]
+                              ) [FactorDesignator]
+                            ) [TermFactor]
+                          ) [AddExprTerm]
+                        ) [RelExprNode]
+                        CondFactNoRelop(
+                        ) [CondFactNoRelop]
+                      ) [CondFactNode]
+                      CondTermTailEmpty(
+                      ) [CondTermTailEmpty]
+                    ) [CondTermNode]
+                    ConditionTailEmpty(
+                    ) [ConditionTailEmpty]
+                  ) [ConditionNode]
+                ) [ExprCond]
+                PrintWidthAbsent(
+                ) [PrintWidthAbsent]
+              ) [MatchedPrint]
+            ) [StatementMatched]
+          ) [StatementListMany]
+        ) [MethodDeclaration]
+      ) [MethodDeclListMany]
+      MethodDeclaration(
+        MethodTypeVoid(
+        ) [MethodTypeVoid]
+       err_voidInExpr
+        FormParsAbsent(
+        ) [FormParsAbsent]
+        LocalVarDeclListMany(
+          LocalVarDeclListEmpty(
+          ) [LocalVarDeclListEmpty]
+          VarDeclaration(
+            TypeIdent(
+             int
+            ) [TypeIdent]
+            VarItemDecl(
+             r
+              ArrayNo(
+              ) [ArrayNo]
+            ) [VarItemDecl]
+            VarItemListEmpty(
+            ) [VarItemListEmpty]
+          ) [VarDeclaration]
+        ) [LocalVarDeclListMany]
+        StatementListMany(
+          StatementListEmpty(
+          ) [StatementListEmpty]
+          StatementMatched(
+            MatchedDesignator(
+              DesignatorAssign(
+                DesignatorIdent(
+                 r
+                  DesignatorSuffixListEmpty(
+                  ) [DesignatorSuffixListEmpty]
+                ) [DesignatorIdent]
+                ExprCond(
+                  ConditionNode(
+                    CondTermNode(
+                      CondFactNode(
+                        RelExprNode(
+                          AddExprTerm(
+                            TermFactor(
+                              FactorDesignator(
+                                DesignatorIdent(
+                                 helper
+                                  DesignatorSuffixListEmpty(
+                                  ) [DesignatorSuffixListEmpty]
+                                ) [DesignatorIdent]
+                                FactorCallPresent(
+                                  ActParsPresent(
+                                    ActParsListNode(
+                                      ExprCond(
+                                        ConditionNode(
+                                          CondTermNode(
+                                            CondFactNode(
+                                              RelExprNode(
+                                                AddExprTerm(
+                                                  TermFactor(
+                                                    FactorNum(
+                                                     1
+                                                    ) [FactorNum]
+                                                  ) [TermFactor]
+                                                ) [AddExprTerm]
+                                              ) [RelExprNode]
+                                              CondFactNoRelop(
+                                              ) [CondFactNoRelop]
+                                            ) [CondFactNode]
+                                            CondTermTailEmpty(
+                                            ) [CondTermTailEmpty]
+                                          ) [CondTermNode]
+                                          ConditionTailEmpty(
+                                          ) [ConditionTailEmpty]
+                                        ) [ConditionNode]
+                                      ) [ExprCond]
+                                      ActParsListEmpty(
+                                      ) [ActParsListEmpty]
+                                    ) [ActParsListNode]
+                                  ) [ActParsPresent]
+                                ) [FactorCallPresent]
+                              ) [FactorDesignator]
+                            ) [TermFactor]
+                          ) [AddExprTerm]
+                        ) [RelExprNode]
+                        CondFactNoRelop(
+                        ) [CondFactNoRelop]
+                      ) [CondFactNode]
+                      CondTermTailEmpty(
+                      ) [CondTermTailEmpty]
+                    ) [CondTermNode]
+                    ConditionTailEmpty(
+                    ) [ConditionTailEmpty]
+                  ) [ConditionNode]
+                ) [ExprCond]
+              ) [DesignatorAssign]
+            ) [MatchedDesignator]
+          ) [StatementMatched]
+        ) [StatementListMany]
+      ) [MethodDeclaration]
+    ) [MethodDeclListMany]
+    MethodDeclaration(
+      MethodTypeVoid(
+      ) [MethodTypeVoid]
+     err_duplicates
+      FormParsAbsent(
+      ) [FormParsAbsent]
+      LocalVarDeclListMany(
+        LocalVarDeclListMany(
+          LocalVarDeclListEmpty(
+          ) [LocalVarDeclListEmpty]
+          VarDeclaration(
+            TypeIdent(
+             int
+            ) [TypeIdent]
+            VarItemDecl(
+             dup
+              ArrayNo(
+              ) [ArrayNo]
+            ) [VarItemDecl]
+            VarItemListEmpty(
+            ) [VarItemListEmpty]
+          ) [VarDeclaration]
+        ) [LocalVarDeclListMany]
+        VarDeclaration(
+          TypeIdent(
+           int
+          ) [TypeIdent]
+          VarItemDecl(
+           dup
+            ArrayNo(
+            ) [ArrayNo]
+          ) [VarItemDecl]
+          VarItemListEmpty(
+          ) [VarItemListEmpty]
+        ) [VarDeclaration]
+      ) [LocalVarDeclListMany]
+      StatementListMany(
+        StatementListEmpty(
+        ) [StatementListEmpty]
+        StatementMatched(
+          MatchedDesignator(
+            DesignatorAssign(
+              DesignatorIdent(
+               gInt
+                DesignatorSuffixListEmpty(
+                ) [DesignatorSuffixListEmpty]
+              ) [DesignatorIdent]
+              ExprCond(
+                ConditionNode(
+                  CondTermNode(
+                    CondFactNode(
+                      RelExprNode(
+                        AddExprTerm(
+                          TermFactor(
+                            FactorNum(
+                             1
+                            ) [FactorNum]
+                          ) [TermFactor]
+                        ) [AddExprTerm]
+                      ) [RelExprNode]
+                      CondFactNoRelop(
+                      ) [CondFactNoRelop]
+                    ) [CondFactNode]
+                    CondTermTailEmpty(
+                    ) [CondTermTailEmpty]
+                  ) [CondTermNode]
+                  ConditionTailEmpty(
+                  ) [ConditionTailEmpty]
+                ) [ConditionNode]
+              ) [ExprCond]
+            ) [DesignatorAssign]
+          ) [MatchedDesignator]
+        ) [StatementMatched]
+      ) [StatementListMany]
+    ) [MethodDeclaration]
+  ) [MethodDeclListMany]
+) [ProgramDecl]
+INFO  19:51:54,929 - ==================================================================
+INFO  19:51:54,945 - Deklarisana promenljiva gInt na liniji 4
+INFO  19:51:54,946 - Deklarisana promenljiva gChar na liniji 5
+INFO  19:51:54,946 - Deklarisana promenljiva gArr na liniji 6
+INFO  19:51:54,954 - Deklarisana konstanta CI = 10 na liniji 8
+INFO  19:51:54,955 - Deklarisana metoda main na liniji 12
+INFO  19:51:54,955 - Deklarisana metoda helper na liniji 15
+INFO  19:51:54,955 - Deklarisana promenljiva x na liniji 22
+INFO  19:51:54,964 - [Local variable] line: 24 | symbol: x | object: rs.etf.pp1.symboltable.concepts.Obj@6093dd95
+ERROR 19:51:54,970 - Simbol 'notDeclared' nije deklarisan na liniji 24
+ERROR 19:51:54,970 - Simbol 'noSuchFn' nije deklarisan na liniji 25
+INFO  19:51:54,970 - Deklarisana metoda err_undeclared na liniji 21
+INFO  19:51:54,971 - Deklarisana promenljiva i na liniji 33
+INFO  19:51:54,971 - Deklarisana promenljiva c na liniji 34
+INFO  19:51:54,971 - [Local variable] line: 36 | symbol: i | object: rs.etf.pp1.symboltable.concepts.Obj@3abbfa04
+INFO  19:51:54,971 - [Global variable] line: 36 | symbol: gChar | object: rs.etf.pp1.symboltable.concepts.Obj@57fffcd7
+ERROR 19:51:54,971 - Nekompatibilni tipovi pri dodeli vrednosti na liniji 36
+INFO  19:51:54,971 - [Local variable] line: 37 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@31ef45e3
+INFO  19:51:54,971 - [Global variable] line: 37 | symbol: gInt | object: rs.etf.pp1.symboltable.concepts.Obj@598067a5
+ERROR 19:51:54,972 - Nekompatibilni tipovi pri dodeli vrednosti na liniji 37
+INFO  19:51:54,972 - Deklarisana metoda err_typeAssign na liniji 32
+ERROR 19:51:54,979 - Pogresan broj argumenata pri pozivu 'helper': ocekivano 1, dato 0 na liniji 46
+INFO  19:51:54,979 - [Function call] line: 46 | symbol: helper | object: rs.etf.pp1.symboltable.concepts.Obj@7085bdee
+ERROR 19:51:54,980 - Pogresan broj argumenata pri pozivu 'helper': ocekivano 1, dato 2 na liniji 47
+INFO  19:51:54,980 - [Function call] line: 47 | symbol: helper | object: rs.etf.pp1.symboltable.concepts.Obj@7085bdee
+INFO  19:51:54,980 - Deklarisana metoda err_argCount na liniji 44
+INFO  19:51:54,980 - Deklarisana promenljiva c na liniji 55
+INFO  19:51:54,980 - [Global variable] line: 57 | symbol: gArr | object: rs.etf.pp1.symboltable.concepts.Obj@1ce92674
+INFO  19:51:54,980 - [Local variable] line: 58 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5700d6b1
+INFO  19:51:54,980 - [Global variable] line: 58 | symbol: gArr | object: rs.etf.pp1.symboltable.concepts.Obj@1ce92674
+ERROR 19:51:54,980 - Indeks niza mora biti int na liniji 58
+INFO  19:51:54,980 - [Array element access] line: 58 | symbol:  | object: rs.etf.pp1.symboltable.concepts.Obj@6fd02e5
+INFO  19:51:54,981 - [Global variable] line: 59 | symbol: gInt | object: rs.etf.pp1.symboltable.concepts.Obj@598067a5
+INFO  19:51:54,981 - [Global variable] line: 59 | symbol: gChar | object: rs.etf.pp1.symboltable.concepts.Obj@57fffcd7
+ERROR 19:51:54,981 - Operator .length se moze primeniti samo na nizove
+INFO  19:51:54,981 - Deklarisana metoda err_array na liniji 54
+INFO  19:51:54,981 - Deklarisana promenljiva c na liniji 67
+INFO  19:51:54,981 - [Local variable] line: 69 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5bcab519
+INFO  19:51:54,981 - [Local variable] line: 70 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5bcab519
+ERROR 19:51:54,982 - Nekompatibilan tip povratne vrednosti na liniji 70
+INFO  19:51:54,982 - Deklarisana metoda err_wrongReturn na liniji 66
+INFO  19:51:54,982 - [Global variable] line: 75 | symbol: gInt | object: rs.etf.pp1.symboltable.concepts.Obj@598067a5
+ERROR 19:51:54,982 - Metoda 'err_missingReturn' nema return naredbu na liniji 73
+INFO  19:51:54,983 - Deklarisana metoda err_missingReturn na liniji 73
+INFO  19:51:54,983 - [Global variable] line: 81 | symbol: gInt | object: rs.etf.pp1.symboltable.concepts.Obj@598067a5
+ERROR 19:51:54,983 - void metoda ne sme vracati vrednost na liniji 81
+INFO  19:51:54,983 - Deklarisana metoda err_voidReturnsValue na liniji 79
+INFO  19:51:54,983 - [Symbolic constant] line: 90 | symbol: CI | object: rs.etf.pp1.symboltable.concepts.Obj@e45f292
+ERROR 19:51:54,983 - Konstantama se ne moze dodeliti vrednost na liniji 90
+INFO  19:51:54,983 - [Symbolic constant] line: 91 | symbol: CI | object: rs.etf.pp1.symboltable.concepts.Obj@e45f292
+ERROR 19:51:54,983 - Inkrement se ne moze primeniti na konstantu na liniji 91
+INFO  19:51:54,983 - [Symbolic constant] line: 92 | symbol: CI | object: rs.etf.pp1.symboltable.concepts.Obj@e45f292
+ERROR 19:51:54,983 - Dekrement se ne moze primeniti na konstantu na liniji 92
+INFO  19:51:54,983 - Deklarisana metoda err_constLValue na liniji 88
+INFO  19:51:54,984 - Deklarisana promenljiva i na liniji 100
+INFO  19:51:54,984 - Deklarisana promenljiva c na liniji 101
+INFO  19:51:54,984 - [Local variable] line: 103 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5f2108b5
+INFO  19:51:54,985 - [Local variable] line: 104 | symbol: i | object: rs.etf.pp1.symboltable.concepts.Obj@31a5c39e
+INFO  19:51:54,985 - [Local variable] line: 104 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5f2108b5
+ERROR 19:51:54,985 - Operandi sabiranja/oduzimanja moraju biti int na liniji 104
+INFO  19:51:54,985 - [Local variable] line: 105 | symbol: i | object: rs.etf.pp1.symboltable.concepts.Obj@31a5c39e
+INFO  19:51:54,985 - [Local variable] line: 105 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5f2108b5
+ERROR 19:51:54,985 - Operandi mnozenja/deljenja moraju biti int na liniji 105
+INFO  19:51:54,985 - [Local variable] line: 106 | symbol: i | object: rs.etf.pp1.symboltable.concepts.Obj@31a5c39e
+INFO  19:51:54,985 - [Local variable] line: 106 | symbol: c | object: rs.etf.pp1.symboltable.concepts.Obj@5f2108b5
+ERROR 19:51:54,986 - Operand unarnog minusa mora biti int na liniji 106
+INFO  19:51:54,986 - Deklarisana metoda err_arithmetic na liniji 99
+INFO  19:51:54,987 - [Symbolic constant] line: 115 | symbol: CI | object: rs.etf.pp1.symboltable.concepts.Obj@e45f292
+ERROR 19:51:54,987 - read() se ne moze primeniti na konstantu na liniji 115
+ERROR 19:51:54,987 - read() zahteva promenljivu na liniji 115
+INFO  19:51:54,987 - [Global variable] line: 116 | symbol: gArr | object: rs.etf.pp1.symboltable.concepts.Obj@1ce92674
+ERROR 19:51:54,988 - print() argument mora biti int, char ili bool na liniji 116
+INFO  19:51:54,988 - Deklarisana metoda err_readPrint na liniji 113
+INFO  19:51:54,988 - Deklarisana promenljiva r na liniji 124
+INFO  19:51:54,988 - [Local variable] line: 126 | symbol: r | object: rs.etf.pp1.symboltable.concepts.Obj@3f49dace
+ERROR 19:51:54,989 - void metoda ne moze se koristiti u izrazu na liniji 126
+INFO  19:51:54,989 - Deklarisana metoda err_voidInExpr na liniji 123
+INFO  19:51:54,989 - Deklarisana promenljiva dup na liniji 134
+ERROR 19:51:54,989 - Simbol 'dup' je vec deklarisan na liniji 135
+INFO  19:51:54,989 - [Global variable] line: 137 | symbol: gInt | object: rs.etf.pp1.symboltable.concepts.Obj@598067a5
+INFO  19:51:54,989 - Deklarisana metoda err_duplicates na liniji 133
+INFO  19:51:54,989 - ==================================================================
+INFO  19:51:54,991 - Parsiranje nije uspesno zavrseno!

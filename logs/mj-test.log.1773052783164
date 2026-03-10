@@ -1,0 +1,493 @@
+INFO  11:08:39,884 - Compiling source file: D:\VII semestar\PP\PROJEKAT\test\validTest.mj
+INFO  11:08:39,927 - #2 program
+INFO  11:08:39,927 - #45 ValidTest
+INFO  11:08:39,928 - #45 int
+INFO  11:08:39,928 - #45 counter
+INFO  11:08:39,929 - #34 ;
+INFO  11:08:39,930 - #45 int
+INFO  11:08:39,930 - #45 total
+INFO  11:08:39,930 - #34 ;
+INFO  11:08:39,930 - #45 int
+INFO  11:08:39,930 - #45 steps
+INFO  11:08:39,931 - #34 ;
+INFO  11:08:39,931 - #42 {
+INFO  11:08:39,931 - #12 void
+INFO  11:08:39,931 - #45 increment
+INFO  11:08:39,932 - #38 (
+INFO  11:08:39,932 - #39 )
+INFO  11:08:39,932 - #42 {
+INFO  11:08:39,933 - #45 counter
+INFO  11:08:39,933 - #32 ++
+INFO  11:08:39,934 - #34 ;
+INFO  11:08:39,934 - #45 total
+INFO  11:08:39,934 - #32 ++
+INFO  11:08:39,935 - #34 ;
+INFO  11:08:39,935 - #43 }
+INFO  11:08:39,935 - #12 void
+INFO  11:08:39,935 - #45 decrement
+INFO  11:08:39,935 - #38 (
+INFO  11:08:39,935 - #39 )
+INFO  11:08:39,935 - #42 {
+INFO  11:08:39,936 - #45 counter
+INFO  11:08:39,936 - #33 --
+INFO  11:08:39,936 - #34 ;
+INFO  11:08:39,936 - #43 }
+INFO  11:08:39,936 - #12 void
+INFO  11:08:39,936 - #45 printAll
+INFO  11:08:39,936 - #38 (
+INFO  11:08:39,936 - #39 )
+INFO  11:08:39,936 - #42 {
+INFO  11:08:39,937 - #9 print
+INFO  11:08:39,937 - #38 (
+INFO  11:08:39,937 - #45 counter
+INFO  11:08:39,937 - #39 )
+INFO  11:08:39,939 - #34 ;
+INFO  11:08:39,940 - #9 print
+INFO  11:08:39,940 - #38 (
+INFO  11:08:39,940 - #45 total
+INFO  11:08:39,940 - #39 )
+INFO  11:08:39,940 - #34 ;
+INFO  11:08:39,940 - #9 print
+INFO  11:08:39,940 - #38 (
+INFO  11:08:39,940 - #45 steps
+INFO  11:08:39,940 - #39 )
+INFO  11:08:39,941 - #34 ;
+INFO  11:08:39,941 - #43 }
+INFO  11:08:39,941 - #12 void
+INFO  11:08:39,941 - #45 main
+INFO  11:08:39,941 - #38 (
+INFO  11:08:39,941 - #39 )
+INFO  11:08:39,941 - #42 {
+INFO  11:08:39,941 - #10 read
+INFO  11:08:39,942 - #38 (
+INFO  11:08:39,942 - #45 counter
+INFO  11:08:39,942 - #39 )
+INFO  11:08:39,942 - #34 ;
+INFO  11:08:39,942 - #10 read
+INFO  11:08:39,942 - #38 (
+INFO  11:08:39,943 - #45 steps
+INFO  11:08:39,943 - #39 )
+INFO  11:08:39,943 - #34 ;
+INFO  11:08:39,943 - #45 increment
+INFO  11:08:39,943 - #38 (
+INFO  11:08:39,943 - #39 )
+INFO  11:08:39,944 - #34 ;
+INFO  11:08:39,944 - #45 increment
+INFO  11:08:39,944 - #38 (
+INFO  11:08:39,944 - #39 )
+INFO  11:08:39,945 - #34 ;
+INFO  11:08:39,945 - #45 increment
+INFO  11:08:39,945 - #38 (
+INFO  11:08:39,945 - #39 )
+INFO  11:08:39,945 - #34 ;
+INFO  11:08:39,945 - #45 decrement
+INFO  11:08:39,945 - #38 (
+INFO  11:08:39,945 - #39 )
+INFO  11:08:39,945 - #34 ;
+INFO  11:08:39,945 - #45 steps
+INFO  11:08:39,945 - #32 ++
+INFO  11:08:39,945 - #34 ;
+INFO  11:08:39,946 - #45 printAll
+INFO  11:08:39,946 - #38 (
+INFO  11:08:39,946 - #39 )
+INFO  11:08:39,946 - #34 ;
+INFO  11:08:39,946 - #43 }
+INFO  11:08:39,946 - #43 }
+INFO  11:08:39,950 - ProgramDecl(
+  ProgramIdent(
+   ValidTest
+  ) [ProgramIdent]
+  DeclarationListMany(
+    DeclarationListMany(
+      DeclarationListMany(
+        DeclarationListEmpty(
+        ) [DeclarationListEmpty]
+        DeclarationVar(
+          VarDeclaration(
+            TypeIdent(
+             int
+            ) [TypeIdent]
+            VarItemDecl(
+             counter
+              ArrayNo(
+              ) [ArrayNo]
+            ) [VarItemDecl]
+            VarItemListEmpty(
+            ) [VarItemListEmpty]
+          ) [VarDeclaration]
+        ) [DeclarationVar]
+      ) [DeclarationListMany]
+      DeclarationVar(
+        VarDeclaration(
+          TypeIdent(
+           int
+          ) [TypeIdent]
+          VarItemDecl(
+           total
+            ArrayNo(
+            ) [ArrayNo]
+          ) [VarItemDecl]
+          VarItemListEmpty(
+          ) [VarItemListEmpty]
+        ) [VarDeclaration]
+      ) [DeclarationVar]
+    ) [DeclarationListMany]
+    DeclarationVar(
+      VarDeclaration(
+        TypeIdent(
+         int
+        ) [TypeIdent]
+        VarItemDecl(
+         steps
+          ArrayNo(
+          ) [ArrayNo]
+        ) [VarItemDecl]
+        VarItemListEmpty(
+        ) [VarItemListEmpty]
+      ) [VarDeclaration]
+    ) [DeclarationVar]
+  ) [DeclarationListMany]
+  MethodDeclListMany(
+    MethodDeclListMany(
+      MethodDeclListMany(
+        MethodDeclListMany(
+          MethodDeclListEmpty(
+          ) [MethodDeclListEmpty]
+          MethodDeclaration(
+            MethodTypeVoid(
+            ) [MethodTypeVoid]
+           increment
+            FormParsAbsent(
+            ) [FormParsAbsent]
+            LocalVarDeclListEmpty(
+            ) [LocalVarDeclListEmpty]
+            StatementListMany(
+              StatementListMany(
+                StatementListEmpty(
+                ) [StatementListEmpty]
+                StatementMatched(
+                  MatchedDesignator(
+                    DesignatorInc(
+                      DesignatorIdent(
+                       counter
+                        DesignatorSuffixListEmpty(
+                        ) [DesignatorSuffixListEmpty]
+                      ) [DesignatorIdent]
+                    ) [DesignatorInc]
+                  ) [MatchedDesignator]
+                ) [StatementMatched]
+              ) [StatementListMany]
+              StatementMatched(
+                MatchedDesignator(
+                  DesignatorInc(
+                    DesignatorIdent(
+                     total
+                      DesignatorSuffixListEmpty(
+                      ) [DesignatorSuffixListEmpty]
+                    ) [DesignatorIdent]
+                  ) [DesignatorInc]
+                ) [MatchedDesignator]
+              ) [StatementMatched]
+            ) [StatementListMany]
+          ) [MethodDeclaration]
+        ) [MethodDeclListMany]
+        MethodDeclaration(
+          MethodTypeVoid(
+          ) [MethodTypeVoid]
+         decrement
+          FormParsAbsent(
+          ) [FormParsAbsent]
+          LocalVarDeclListEmpty(
+          ) [LocalVarDeclListEmpty]
+          StatementListMany(
+            StatementListEmpty(
+            ) [StatementListEmpty]
+            StatementMatched(
+              MatchedDesignator(
+                DesignatorDec(
+                  DesignatorIdent(
+                   counter
+                    DesignatorSuffixListEmpty(
+                    ) [DesignatorSuffixListEmpty]
+                  ) [DesignatorIdent]
+                ) [DesignatorDec]
+              ) [MatchedDesignator]
+            ) [StatementMatched]
+          ) [StatementListMany]
+        ) [MethodDeclaration]
+      ) [MethodDeclListMany]
+      MethodDeclaration(
+        MethodTypeVoid(
+        ) [MethodTypeVoid]
+       printAll
+        FormParsAbsent(
+        ) [FormParsAbsent]
+        LocalVarDeclListEmpty(
+        ) [LocalVarDeclListEmpty]
+        StatementListMany(
+          StatementListMany(
+            StatementListMany(
+              StatementListEmpty(
+              ) [StatementListEmpty]
+              StatementMatched(
+                MatchedPrint(
+                  ExprCond(
+                    ConditionNode(
+                      CondTermNode(
+                        CondFactNode(
+                          RelExprNode(
+                            AddExprTerm(
+                              TermFactor(
+                                FactorDesignator(
+                                  DesignatorIdent(
+                                   counter
+                                    DesignatorSuffixListEmpty(
+                                    ) [DesignatorSuffixListEmpty]
+                                  ) [DesignatorIdent]
+                                  FactorCallAbsent(
+                                  ) [FactorCallAbsent]
+                                ) [FactorDesignator]
+                              ) [TermFactor]
+                            ) [AddExprTerm]
+                          ) [RelExprNode]
+                          CondFactNoRelop(
+                          ) [CondFactNoRelop]
+                        ) [CondFactNode]
+                        CondTermTailEmpty(
+                        ) [CondTermTailEmpty]
+                      ) [CondTermNode]
+                      ConditionTailEmpty(
+                      ) [ConditionTailEmpty]
+                    ) [ConditionNode]
+                  ) [ExprCond]
+                  PrintWidthAbsent(
+                  ) [PrintWidthAbsent]
+                ) [MatchedPrint]
+              ) [StatementMatched]
+            ) [StatementListMany]
+            StatementMatched(
+              MatchedPrint(
+                ExprCond(
+                  ConditionNode(
+                    CondTermNode(
+                      CondFactNode(
+                        RelExprNode(
+                          AddExprTerm(
+                            TermFactor(
+                              FactorDesignator(
+                                DesignatorIdent(
+                                 total
+                                  DesignatorSuffixListEmpty(
+                                  ) [DesignatorSuffixListEmpty]
+                                ) [DesignatorIdent]
+                                FactorCallAbsent(
+                                ) [FactorCallAbsent]
+                              ) [FactorDesignator]
+                            ) [TermFactor]
+                          ) [AddExprTerm]
+                        ) [RelExprNode]
+                        CondFactNoRelop(
+                        ) [CondFactNoRelop]
+                      ) [CondFactNode]
+                      CondTermTailEmpty(
+                      ) [CondTermTailEmpty]
+                    ) [CondTermNode]
+                    ConditionTailEmpty(
+                    ) [ConditionTailEmpty]
+                  ) [ConditionNode]
+                ) [ExprCond]
+                PrintWidthAbsent(
+                ) [PrintWidthAbsent]
+              ) [MatchedPrint]
+            ) [StatementMatched]
+          ) [StatementListMany]
+          StatementMatched(
+            MatchedPrint(
+              ExprCond(
+                ConditionNode(
+                  CondTermNode(
+                    CondFactNode(
+                      RelExprNode(
+                        AddExprTerm(
+                          TermFactor(
+                            FactorDesignator(
+                              DesignatorIdent(
+                               steps
+                                DesignatorSuffixListEmpty(
+                                ) [DesignatorSuffixListEmpty]
+                              ) [DesignatorIdent]
+                              FactorCallAbsent(
+                              ) [FactorCallAbsent]
+                            ) [FactorDesignator]
+                          ) [TermFactor]
+                        ) [AddExprTerm]
+                      ) [RelExprNode]
+                      CondFactNoRelop(
+                      ) [CondFactNoRelop]
+                    ) [CondFactNode]
+                    CondTermTailEmpty(
+                    ) [CondTermTailEmpty]
+                  ) [CondTermNode]
+                  ConditionTailEmpty(
+                  ) [ConditionTailEmpty]
+                ) [ConditionNode]
+              ) [ExprCond]
+              PrintWidthAbsent(
+              ) [PrintWidthAbsent]
+            ) [MatchedPrint]
+          ) [StatementMatched]
+        ) [StatementListMany]
+      ) [MethodDeclaration]
+    ) [MethodDeclListMany]
+    MethodDeclaration(
+      MethodTypeVoid(
+      ) [MethodTypeVoid]
+     main
+      FormParsAbsent(
+      ) [FormParsAbsent]
+      LocalVarDeclListEmpty(
+      ) [LocalVarDeclListEmpty]
+      StatementListMany(
+        StatementListMany(
+          StatementListMany(
+            StatementListMany(
+              StatementListMany(
+                StatementListMany(
+                  StatementListMany(
+                    StatementListMany(
+                      StatementListEmpty(
+                      ) [StatementListEmpty]
+                      StatementMatched(
+                        MatchedRead(
+                          DesignatorIdent(
+                           counter
+                            DesignatorSuffixListEmpty(
+                            ) [DesignatorSuffixListEmpty]
+                          ) [DesignatorIdent]
+                        ) [MatchedRead]
+                      ) [StatementMatched]
+                    ) [StatementListMany]
+                    StatementMatched(
+                      MatchedRead(
+                        DesignatorIdent(
+                         steps
+                          DesignatorSuffixListEmpty(
+                          ) [DesignatorSuffixListEmpty]
+                        ) [DesignatorIdent]
+                      ) [MatchedRead]
+                    ) [StatementMatched]
+                  ) [StatementListMany]
+                  StatementMatched(
+                    MatchedDesignator(
+                      DesignatorCall(
+                        DesignatorIdent(
+                         increment
+                          DesignatorSuffixListEmpty(
+                          ) [DesignatorSuffixListEmpty]
+                        ) [DesignatorIdent]
+                        ActParsAbsent(
+                        ) [ActParsAbsent]
+                      ) [DesignatorCall]
+                    ) [MatchedDesignator]
+                  ) [StatementMatched]
+                ) [StatementListMany]
+                StatementMatched(
+                  MatchedDesignator(
+                    DesignatorCall(
+                      DesignatorIdent(
+                       increment
+                        DesignatorSuffixListEmpty(
+                        ) [DesignatorSuffixListEmpty]
+                      ) [DesignatorIdent]
+                      ActParsAbsent(
+                      ) [ActParsAbsent]
+                    ) [DesignatorCall]
+                  ) [MatchedDesignator]
+                ) [StatementMatched]
+              ) [StatementListMany]
+              StatementMatched(
+                MatchedDesignator(
+                  DesignatorCall(
+                    DesignatorIdent(
+                     increment
+                      DesignatorSuffixListEmpty(
+                      ) [DesignatorSuffixListEmpty]
+                    ) [DesignatorIdent]
+                    ActParsAbsent(
+                    ) [ActParsAbsent]
+                  ) [DesignatorCall]
+                ) [MatchedDesignator]
+              ) [StatementMatched]
+            ) [StatementListMany]
+            StatementMatched(
+              MatchedDesignator(
+                DesignatorCall(
+                  DesignatorIdent(
+                   decrement
+                    DesignatorSuffixListEmpty(
+                    ) [DesignatorSuffixListEmpty]
+                  ) [DesignatorIdent]
+                  ActParsAbsent(
+                  ) [ActParsAbsent]
+                ) [DesignatorCall]
+              ) [MatchedDesignator]
+            ) [StatementMatched]
+          ) [StatementListMany]
+          StatementMatched(
+            MatchedDesignator(
+              DesignatorInc(
+                DesignatorIdent(
+                 steps
+                  DesignatorSuffixListEmpty(
+                  ) [DesignatorSuffixListEmpty]
+                ) [DesignatorIdent]
+              ) [DesignatorInc]
+            ) [MatchedDesignator]
+          ) [StatementMatched]
+        ) [StatementListMany]
+        StatementMatched(
+          MatchedDesignator(
+            DesignatorCall(
+              DesignatorIdent(
+               printAll
+                DesignatorSuffixListEmpty(
+                ) [DesignatorSuffixListEmpty]
+              ) [DesignatorIdent]
+              ActParsAbsent(
+              ) [ActParsAbsent]
+            ) [DesignatorCall]
+          ) [MatchedDesignator]
+        ) [StatementMatched]
+      ) [StatementListMany]
+    ) [MethodDeclaration]
+  ) [MethodDeclListMany]
+) [ProgramDecl]
+INFO  11:08:39,952 - ==================================================================
+INFO  11:08:39,959 - Deklarisana promenljiva counter na liniji 4
+INFO  11:08:39,959 - Deklarisana promenljiva total na liniji 5
+INFO  11:08:39,959 - Deklarisana promenljiva steps na liniji 6
+INFO  11:08:39,965 - [Global variable] line: 12 | symbol: counter | object: rs.etf.pp1.symboltable.concepts.Obj@7823a2f9
+INFO  11:08:39,965 - [Global variable] line: 13 | symbol: total | object: rs.etf.pp1.symboltable.concepts.Obj@46d56d67
+INFO  11:08:39,966 - Deklarisana metoda increment na liniji 10
+INFO  11:08:39,966 - [Global variable] line: 19 | symbol: counter | object: rs.etf.pp1.symboltable.concepts.Obj@7823a2f9
+INFO  11:08:39,966 - Deklarisana metoda decrement na liniji 17
+INFO  11:08:39,966 - [Global variable] line: 25 | symbol: counter | object: rs.etf.pp1.symboltable.concepts.Obj@7823a2f9
+INFO  11:08:39,966 - [Global variable] line: 26 | symbol: total | object: rs.etf.pp1.symboltable.concepts.Obj@46d56d67
+INFO  11:08:39,967 - [Global variable] line: 27 | symbol: steps | object: rs.etf.pp1.symboltable.concepts.Obj@d8355a8
+INFO  11:08:39,967 - Deklarisana metoda printAll na liniji 23
+INFO  11:08:39,967 - [Global variable] line: 33 | symbol: counter | object: rs.etf.pp1.symboltable.concepts.Obj@7823a2f9
+INFO  11:08:39,967 - [Global variable] line: 34 | symbol: steps | object: rs.etf.pp1.symboltable.concepts.Obj@d8355a8
+INFO  11:08:39,967 - [Function call] line: 36 | symbol: increment | object: rs.etf.pp1.symboltable.concepts.Obj@59fa1d9b
+INFO  11:08:39,967 - [Function call] line: 36 | symbol: increment | object: rs.etf.pp1.symboltable.concepts.Obj@59fa1d9b
+INFO  11:08:39,967 - [Function call] line: 37 | symbol: increment | object: rs.etf.pp1.symboltable.concepts.Obj@59fa1d9b
+INFO  11:08:39,968 - [Function call] line: 37 | symbol: increment | object: rs.etf.pp1.symboltable.concepts.Obj@59fa1d9b
+INFO  11:08:39,968 - [Function call] line: 38 | symbol: increment | object: rs.etf.pp1.symboltable.concepts.Obj@59fa1d9b
+INFO  11:08:39,968 - [Function call] line: 38 | symbol: increment | object: rs.etf.pp1.symboltable.concepts.Obj@59fa1d9b
+INFO  11:08:39,968 - [Function call] line: 39 | symbol: decrement | object: rs.etf.pp1.symboltable.concepts.Obj@28d25987
+INFO  11:08:39,968 - [Function call] line: 39 | symbol: decrement | object: rs.etf.pp1.symboltable.concepts.Obj@28d25987
+INFO  11:08:39,968 - [Global variable] line: 41 | symbol: steps | object: rs.etf.pp1.symboltable.concepts.Obj@d8355a8
+INFO  11:08:39,969 - [Function call] line: 43 | symbol: printAll | object: rs.etf.pp1.symboltable.concepts.Obj@4501b7af
+INFO  11:08:39,969 - [Function call] line: 43 | symbol: printAll | object: rs.etf.pp1.symboltable.concepts.Obj@4501b7af
+INFO  11:08:39,969 - Deklarisana metoda main na liniji 31
+INFO  11:08:39,969 - ==================================================================
+INFO  11:08:39,970 - Parsiranje uspesno zavrseno :)

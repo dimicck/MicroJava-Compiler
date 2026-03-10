@@ -1,0 +1,140 @@
+program InvalidTests
+
+// Globals required as targets for error cases
+int  gInt;
+char gChar;
+int  gArr[];
+
+const int CI = 10;
+
+{
+  // Minimal valid main — required by language spec
+  void main() { }
+
+  // Helper with one formal param — needed so argument-count errors are checkable
+  void helper(int p) { }
+
+
+  // -------------------------------------------------------
+  //  1. UNDECLARED SYMBOLS
+  // -------------------------------------------------------
+  void err_undeclared()
+  int x;
+  {
+    x = notDeclared;      // ERROR: 'notDeclared' not in symbol table
+    noSuchFn();           // ERROR: 'noSuchFn'   not in symbol table
+  }
+
+
+  // -------------------------------------------------------
+  //  2. WRONG TYPES IN ASSIGNMENTS
+  // -------------------------------------------------------
+  void err_typeAssign()
+  int i;
+  char c;
+  {
+    i = gChar;            // ERROR: char  assigned to int
+    c = gInt;             // ERROR: int   assigned to char
+  }
+
+
+  // -------------------------------------------------------
+  //  3. INCORRECT FUNCTION ARGUMENTS
+  // -------------------------------------------------------
+  void err_argCount()
+  {
+    helper();             // ERROR: expects 1 arg, got 0
+    helper(1, 2);         // ERROR: expects 1 arg, got 2
+  }
+
+
+  // -------------------------------------------------------
+  //  4. INVALID ARRAY ACCESS
+  // -------------------------------------------------------
+  void err_array()
+  char c;
+  {
+    gArr    = new int[5];
+    gArr[c] = 1;          // ERROR: char used as array index (must be int)
+    gInt    = gChar.length; // ERROR: .length on non-array variable
+  }
+
+
+  // -------------------------------------------------------
+  //  5. INCORRECT RETURN TYPES
+  // -------------------------------------------------------
+  int err_wrongReturn()
+  char c;
+  {
+    c = 'x';
+    return c;             // ERROR: char returned from int method
+  }
+
+  int err_missingReturn()
+  {
+    gInt = 1;
+                          // ERROR: non-void method has no return statement
+  }
+
+  void err_voidReturnsValue()
+  {
+    return gInt;          // ERROR: void method must not return a value
+  }
+
+
+  // -------------------------------------------------------
+  //  6. CONSTANTS USED AS L-VALUES
+  // -------------------------------------------------------
+  void err_constLValue()
+  {
+    CI = 5;               // ERROR: cannot assign to constant
+    CI++;                 // ERROR: cannot increment constant
+    CI--;                 // ERROR: cannot decrement constant
+  }
+
+
+  // -------------------------------------------------------
+  //  7. ARITHMETIC WITH WRONG TYPES
+  // -------------------------------------------------------
+  void err_arithmetic()
+  int i;
+  char c;
+  {
+    c = 'x';
+    i = c + 1;            // ERROR: char in addition   (must be int)
+    i = c * 2;            // ERROR: char in multiplication
+    i = -c;               // ERROR: unary minus on char
+  }
+
+
+  // -------------------------------------------------------
+  //  8. INVALID read() / print() TARGETS
+  // -------------------------------------------------------
+  void err_readPrint()
+  {
+    read(CI);             // ERROR: read() target must be a variable, not a constant
+    print(gArr);          // ERROR: print() argument cannot be an array type
+  }
+
+
+  // -------------------------------------------------------
+  //  9. VOID METHOD IN EXPRESSION CONTEXT
+  // -------------------------------------------------------
+  void err_voidInExpr()
+  int r;
+  {
+    r = helper(1);        // ERROR: void method cannot be used in an expression
+  }
+
+
+  // -------------------------------------------------------
+  // 10. DUPLICATE DECLARATIONS IN SAME SCOPE
+  // -------------------------------------------------------
+  void err_duplicates()
+  int  dup;
+  int  dup;              // ERROR: 'dup' already declared in this scope
+  {
+    gInt = 1;
+  }
+
+}

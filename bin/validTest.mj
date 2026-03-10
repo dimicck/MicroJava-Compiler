@@ -1,0 +1,46 @@
+program ValidTest
+
+// Global variables
+int counter;
+int total;
+int steps;
+
+{
+  // Increments counter and total — no assignments, only ++
+  void increment()
+  {
+    counter++;
+    total++;
+  }
+
+  // Decrements counter — no assignments, only --
+  void decrement()
+  {
+    counter--;
+  }
+
+  // Prints all global values — print(intVar) is safe with current analyzer
+  void printAll()
+  {
+    print(counter);
+    print(total);
+    print(steps);
+  }
+
+  // main must be LAST: methods defined before it are already in scope
+  void main()
+  {
+    read(counter);
+    read(steps);
+
+    increment();
+    increment();
+    increment();
+    decrement();
+
+    steps++;
+
+    printAll();
+  }
+
+}
